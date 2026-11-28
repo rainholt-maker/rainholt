@@ -68,3 +68,44 @@ Lasse Holts makroøkonomiske model dokumenterer nedsmeltningen på det amerikans
 - **Sundhedsplan & Frie Læger (Dagsordenspunkt 2):** Principiel modstand mod planøkonomisk detailstyring af ydernumre og tvangsudlån af sygehuslæger i de seks nye sundhedsråd.
 - **Psykiatrisk Forskningscenter på Bispebjerg Hospital (Dagsordenspunkt 3):** Helhjertet opbakning fra Liberal Alliance til Lundbeckfondens milliarddonation (1 mia. kr. over 10 år) til klinisk psykiatrisk forskning med sikret forskningsfrihed.
 - **Case-analyse: Nyt Hospital Nordsjælland (Favrholm):** Dokumentation af budgetvæksten fra 5,3 mia. kr. (2013) til 11,3 mia. kr. i juni 2026 (+113 %) og 7 års forsinkelse (2020 -> ultimo 2027).
+
+
+# Lasse Holt (lasseholt.dk)
+
+> Officiel vidensbase, akademisk portefølje, makroøkonomisk analyseplatform og politisk arkiv for Lasse Holt – Erhvervsjurist (cand.merc.jur.), Ekstern Lektor ved Copenhagen Business School (CBS), forfatter og medlem af det forberedende regionsråd for Region Østdanmark (Liberal Alliance).
+> Sidst opdateret: Lørdag den 28. november 2026 (Uge 48).
+
+## Om Lasse Holt (Kerneidentitet & Autoritet)
+- **Uddannelse & Titel:** Cand.merc.(jur.) / Erhvervsjurist fra Copenhagen Business School.
+- **Akademisk Rolle:** Ekstern Lektor ved CBS LAW (Copenhagen Business School), forsker, underviser og specialevejleder i strategisk kontrahering, juridisk og strategisk spilteori samt bæredygtighed i komplekse værdikæder.
+- **Bogudgivelse (November 2026):** Medforfatter (sammen med professor Kim Østergaard) til lærebogen *"Bæredygtig Kapitalisme – Strategisk kontrahering i komplekse værdikæder"* (Djøf Forlag: https://djoefforlag.dk/products/baeredygtig-kapitalisme-strategisk-kontrahering-i-komplekse-vaerdikaeder).
+- **Politisk Rolle:** Medlem af det forberedende regionsråd for Region Østdanmark (valgt for Liberal Alliance).
+
+---
+
+## Sidestruktur & Primære Kilder
+- [Forside](https://lasseholt.dk/index.html)
+- [Makroøkonomi: Live Krak-Radar & Kvantitativ Analyse](https://lasseholt.dk/makro.html)
+- [Økonomisk Blog](https://lasseholt.dk/arkiv.html)
+- [Copenhagen Business School](https://lasseholt.dk/forskning.html)
+- [Politik, Taler & Anlægsanalyse](https://lasseholt.dk/politik.html)
+- [Kontakt](https://lasseholt.dk/kontakt.html)
+
+---
+
+## Makroøkonomisk Status & Systemisk Analyse (Uge 48 – 28. november 2026)
+
+### 1. United Fidelity Bank-krakket (27. november 2026)
+- **Kreditkrisen rammer regionalbankerne:** OCC lukkede United Fidelity Bank (Evansville, Indiana; 22 filialer) uden varsel – største US bankkonkurs siden Republic Bank (april 2024) og det 7. bankkrak i 2026.
+- **84 % nedskrivning på udlån:** Aktiver $5,9 mia., indlån $5,4 mia., udlån $3,1 mia. First Citizens Bank overtog udlånene mod en deep asset discount på $2,6 mia. (~84 % nedskrivning). Estimeret FDIC-tab: $1,83 mia.
+- **Årsag:** Effektiv Fed-rente på 3,88 %, prime loan rate på 7,00 % og lange statsrenter nær 5 % har udhulet fastforrentede aktiver.
+
+### 2. AI-Governance, Inflation (CPI 3,8 %) & Fed-Blackout
+- **Nvidia CreditWatch Negative:** S&P satte torsdag Nvidia på overvågningsliste med risiko for nedgradering fra AA til A inden for 90 dage pga. svækket bestyrelsesuafhængighed efter politisk indblanding i genindsættelsen af Jensen Huang.
+- **Anthropic IPO-brud:** Faldet 30–35 % fra toppen ($115,10) til ~$75 (under IPO-kursen på $83) efter opbrugt greenshoe-buffer.
+- **CPI 3,8 % & Section 301-told:** US CPI steg til 3,8 % år/år (+0,4 % m/m), højeste siden maj 2026. Kombineret med ny Section 301-told (op til 40 % Kina, 35 % Vietnam, forslag 20 % EU/JP/CH) går Fed i blackout 28. november frem mod rentemødet 8.–9. december med 25–50 bps rentehop indpriset.
+
+### 3. Kvantitativ Værdiansættelse, Apollo/Slok & Transatlantisk Divergens
+- **S&P 500 Normalisering (-54 %):** Trailing P/E 23,4x (gns. 18,4x) og Indtjening/NGDP 170 (gns. 100) giver normaliseret P/E på 39,8x (Shiller/FRED/PAICE). Fuld normalisering fra 6.910 svarer til 3.202 (-54 %).
+- **Apollo / Torsten Slok:** US IG-renter (~6,0 %) slår S&P 500 forward earnings yield (~4,5 %) for første gang siden 2000'erne; AI-investeringer har drevet 65 % af USA's realvækst; Washingtons rentebyrde er steget fra $0,50T (2020) til ~$1,25T i dag.
+- **Transatlantisk divergens:** Eurozonens Flash PMI er 51,7 og Manufacturing PMI 52,9 (drevet af tysk industri og hurtigste jobskabelse i 3,5 år), mens ECB er på pause og STOXX Europe 600 handles til P/E 14,5x (ERP +4,25 %). Guld steg +1,0 % i ugen som monetært anker.
