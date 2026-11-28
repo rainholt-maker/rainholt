@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Makroøkonomi: Live Krak-Radar & Kvantitativ Analyse – Lasse Holt</title>
-    <meta name="description" content="Live markedsfeed, interaktive grafer for VIX og US 10Y samt kvantitativ radar pr. 25. november 2026: Nasdaq -4 %, Nvidia -8,5 %, Anthropic under IPO-kurs, Section 301-told og S&P 500 normalisering (-54 %).">
+    <meta name="description" content="Live markedsfeed og kvantitativ radar pr. 28. november 2026: United Fidelity Bank-krakket (84 % udlånsnedskrivning), US CPI 3,8 %, S&P CreditWatch på Nvidia, Eurozone PMI 52,9, Apollo/Slok og S&P 500 normalisering (-54 %).">
     <style>
         :root {
             --primary: #1e3a8a;
@@ -211,6 +211,7 @@
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 16px;
+            margin-bottom: 18px;
         }
         @media (max-width: 780px) { .live-log-grid { grid-template-columns: 1fr; } }
         .log-box {
@@ -439,7 +440,6 @@
 
         <!-- INTERAKTIVE TRADINGVIEW GRAFER: VIX & US 10Y SIDE OM SIDE -->
         <section class="tv-charts-grid">
-            <!-- GRAF 1: VIX -->
             <div class="tv-chart-box">
                 <div class="tv-chart-title">
                     <span>VIX – Frygtens Indeks (Live)</span>
@@ -469,7 +469,6 @@
                 </div>
             </div>
 
-            <!-- GRAF 2: US 10Y STATSRENTE -->
             <div class="tv-chart-box">
                 <div class="tv-chart-title">
                     <span>US 10-Årig Statsrente (FRED: DGS10)</span>
@@ -501,32 +500,32 @@
         </section>
 
         <div class="status-bar">
-            <span><strong>OPDATERET:</strong> ONSDAG 25. NOV. 2026 KL. 16:00</span>
-            <span>S&amp;P 500 UNDER 200-DAGES GNS. &bull; VIX ~29–30 &bull; SECTION 301 TOLD AKTIVERET</span>
+            <span><strong>OPDATERET:</strong> LØRDAG 28. NOV. 2026 (UGE 48)</span>
+            <span>UNITED FIDELITY BANK LUKKET (&minus;84&nbsp;% UDLÅNSNEDSKRIVNING) &bull; US CPI 3,8&nbsp;% &bull; FED I BLACKOUT</span>
             <a href="arkiv.html" style="color: #7f1d1d; font-weight: 700; text-decoration: none;">Økonomisk Blog &rarr;</a>
         </div>
 
         <!-- TOP KPI STRIP -->
         <section class="kpi-strip">
             <div class="kpi-box">
-                <span class="kpi-lbl">Onsdag Åbning (US)</span>
-                <span class="kpi-val">NDX &minus;4,0&nbsp;%</span>
-                <span class="kpi-sub">S&amp;P &minus;2,6&nbsp;% (8 af 9 dage i minus)</span>
+                <span class="kpi-lbl">United Fidelity Bank</span>
+                <span class="kpi-val">&minus;84&nbsp;% Nedslag</span>
+                <span class="kpi-sub">$2,6B rabat på $3,1B udlån (FDIC: $1,83B)</span>
             </div>
             <div class="kpi-box">
-                <span class="kpi-lbl">Anthropic IPO-Brud</span>
-                <span class="kpi-val">$74–75</span>
-                <span class="kpi-sub">Under IPO ($83) &bull; &minus;35&nbsp;% fra top</span>
+                <span class="kpi-lbl">USA Inflation (CPI)</span>
+                <span class="kpi-val">3,8&nbsp;% YoY</span>
+                <span class="kpi-sub">+0,4&nbsp;% m/m &bull; Fed-hop 8.–9. dec.</span>
             </div>
             <div class="kpi-box">
-                <span class="kpi-lbl">US 10Y / 30Y Rente</span>
-                <span class="kpi-val">4,90&nbsp;% / 5,30&nbsp;%</span>
-                <span class="kpi-sub">Ingen sikker havn ved aktiekrak</span>
+                <span class="kpi-lbl">Nvidia &amp; Anthropic</span>
+                <span class="kpi-val">AA &rarr; A Watch</span>
+                <span class="kpi-sub">S&amp;P CreditWatch &bull; ANTH ~$75 (&minus;35&nbsp;%)</span>
             </div>
             <div class="kpi-box">
-                <span class="kpi-lbl">Fed Dec. / Jan. Hop</span>
-                <span class="kpi-val">97&nbsp;% / 63&nbsp;%</span>
-                <span class="kpi-sub">Stagflation + Section 301-told</span>
+                <span class="kpi-lbl">Eurozone Industri PMI</span>
+                <span class="kpi-val">52,9 (Flash)</span>
+                <span class="kpi-sub">Samlet: 51,7 &bull; Tysk fremgang</span>
             </div>
             <div class="kpi-box">
                 <span class="kpi-lbl">S&amp;P Normalisering</span>
@@ -535,34 +534,86 @@
             </div>
         </section>
 
-        <!-- SEKTION 0: LIVE KRAK-STATUS (ONSDAG 25. NOVEMBER 2026) -->
+        <!-- SEKTION 0: UGE 48 STATUS (UNITED FIDELITY BANK, CPI 3,8% & AI GOVERNANCE) -->
         <section class="quant-card accent-red">
             <div class="section-head">
-                <h2>Live Status (25. nov.): Dobbelt Klemme – AI-Kollaps &amp; Section 301-Toldmur</h2>
-                <span class="section-badge">VÆRSTE NOVEMBER SIDEN 2008</span>
+                <h2>Uge 48 Status (28. nov.): Bankkrak i USA, CPI på 3,8&nbsp;% &amp; S&amp;P CreditWatch på Nvidia</h2>
+                <span class="section-badge">7. US BANKKRAK I 2026</span>
             </div>
-            <p class="quant-sub">Mandagens politisk orkestrerede lettelsesrally på +30&nbsp;% i Nvidia er fordampet. Markedet rammes samtidigt af AI-likvidation og ny tolddrevet inflation.</p>
+            <p class="quant-sub">Fredagens lukning af United Fidelity Bank flytter kreditkrisen fra AI-sektoren direkte ind i det traditionelle banksystem, mens Fed går i blackout frem mod rentemødet den 8.–9. december.</p>
 
             <div class="live-log-grid">
                 <div class="log-box">
-                    <h3>A. AI-Korthusets Tre Samtidige Brud</h3>
+                    <h3>A. United Fidelity Bank: Kreditdestruktion på Balancen</h3>
                     <ul class="log-list">
-                        <li><strong>Nvidia (&minus;8,5&nbsp;% onsdag efter &minus;6&nbsp;% tirsdag):</strong> Genindsættelsen af Jensen Huang var et klassisk <em>bear market rally</em>.</li>
-                        <li><strong>Dell Technologies (&minus;12&nbsp;% tirsdag / &minus;7&nbsp;% onsdag):</strong> Trods rekordomsætning og opjustering sælges aktien hårdt ned – gode nyheder bruges til likvidation.</li>
-                        <li><strong>Anthropic dumper lakmusprøven:</strong> Udbudt til $83 (top $115,10 d. 19. nov.), lukkede tirsdag i $81,91 efter opbrugt <em>greenshoe</em>-buffer og dykker onsdag til $74–75 (&minus;35&nbsp;% fra toppen på 4 dage).</li>
-                        <li><strong>Teknisk brud:</strong> S&amp;P 500 under 200-dages glidende gennemsnit; VIX presset op i 29–30.</li>
+                        <li><strong>OCC-lukning uden varsel (27. nov.):</strong> Største amerikanske bankkonkurs siden Republic Bank (april 2024) og det 7. bankkrak i 2026 (22 filialer på tværs af 5 stater/territorier).</li>
+                        <li><strong>84&nbsp;% nedskrivning på udlån:</strong> Ved overdragelsen til First Citizens Bank krævede køber et nedslag (<em>deep asset discount</em>) på <strong>$2,6 mia.</strong> på udlånsporteføljen på $3,1 mia. (aktiver: $5,9 mia., indlån: $5,4 mia.).</li>
+                        <li><strong>FDIC-regning:</strong> Indskydergarantifonden estimerer et tab på <strong>$1,83 mia.</strong> (knap 13 mia. kr.).</li>
+                        <li><strong>Årsag:</strong> Effektiv Fed-rente på 3,88&nbsp;%, prime loan rate på 7,00&nbsp;% og lange statsrenter nær 5&nbsp;% har udhulet fastforrentede aktiver.</li>
                     </ul>
                 </div>
 
                 <div class="log-box">
-                    <h3>B. Section 301-Told &amp; Obligationsmarkedets Dom</h3>
+                    <h3>B. AI-Governance, Section 301 &amp; Transatlantisk Divergens</h3>
                     <ul class="log-list">
-                        <li><strong>Ny toldoffensiv:</strong> Efter Højesterets underkendelse af <em>Liberation Day</em>-tolden lancerer USTR Jamieson Greer Section 301-told mod Kina, EU, Japan, Sydkorea, Taiwan og 11 andre lande (undtagelser: energi, medicin, visse chips).</li>
-                        <li><strong>Stagflationær boomerang:</strong> Kevin Warshs stramme pengepolitik har styrket dollaren og udhulet eksisterende told, hvilket udløser nye handelsbarrierer.</li>
-                        <li><strong>Obligationer nægter at redde aktier:</strong> Trods &minus;4&nbsp;% i Nasdaq ligger 10Y fastlåst i <strong>4,85–4,92&nbsp;%</strong> og 30Y i <strong>5,26–5,33&nbsp;%</strong>. Term Premium holdes oppe af toldinflation.</li>
-                        <li><strong>Fed-stramning indpriset:</strong> 97&nbsp;% sandsynlighed for rentehop i december og 63&nbsp;% for januar.</li>
+                        <li><strong>S&amp;P sætter Nvidia på CreditWatch (AA &rarr; A):</strong> Efter Trumps indblanding i genindsættelsen af Jensen Huang advarer S&amp;P om nedgradering inden for 90 dage pga. svækket bestyrelsesuafhængighed.</li>
+                        <li><strong>Anthropic dumpet:</strong> Faldet 30–35&nbsp;% fra toppen ($115,10) til ~$75 – markant under IPO-kursen ($83) efter opbrugt <em>greenshoe</em>-buffer.</li>
+                        <li><strong>Section 301 &amp; Fed-blackout:</strong> Ny told (op til 40&nbsp;% Kina, 35&nbsp;% Vietnam, forslag 20&nbsp;% EU/JP/CH) + CPI på 3,8&nbsp;% låser Fed fast til 25–50 bps rentehop den 8.–9. december.</li>
+                        <li><strong>Europa holder stand:</strong> Tysk industri løfter Eurozone Manufacturing PMI til <strong>52,9</strong> (hurtigste jobskabelse i 3,5 år), mens ECB kan afvente på pause.</li>
                     </ul>
                 </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Aktiv / Nøgletal (Uge 48)</th>
+                            <th class="num">Udvikling / Niveau</th>
+                            <th>Makroøkonomisk Signal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Nasdaq Composite</strong></td>
+                            <td class="num txt-red">&minus;1,23&nbsp;%</td>
+                            <td>Fortsat AI-volatilitet; mandagens +30&nbsp;% Nvidia-hop blev hurtigt solgt ned</td>
+                        </tr>
+                        <tr>
+                            <td><strong>S&amp;P 500 / Dow Jones</strong></td>
+                            <td class="num txt-green">+0,10&nbsp;% / +2,21&nbsp;%</td>
+                            <td>Kraftig sektorrotation væk fra mega-cap tech over i traditionel industri</td>
+                        </tr>
+                        <tr>
+                            <td><strong>US 10Y / 30Y Statsrente</strong></td>
+                            <td class="num">4,85&nbsp;% / 5,28&nbsp;%</td>
+                            <td>10Y &minus;19 bps på bankuro, men 30Y fastholder højt <strong>Term Premium</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>USA Inflation (CPI)</strong></td>
+                            <td class="num txt-red">3,8&nbsp;% YoY (+0,4&nbsp;% m/m)</td>
+                            <td>Højeste niveau siden maj 2026; cementerer Feds renteforhøjelse i december</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Eurozonen Flash PMI</strong></td>
+                            <td class="num txt-green">51,7 (Industri: 52,9)</td>
+                            <td>Tysk industrifremgang løfter eurozonen trods dybere fransk nedtur</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Guld</strong></td>
+                            <td class="num txt-green">+1,0&nbsp;% (uge)</td>
+                            <td>Monetært anker mod amerikansk bankuro og langsigtet gældsdevaluering</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="source-footer">
+                <strong>Kilder (Uge 48):</strong> 
+                <a href="https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/" target="_blank" rel="noopener noreferrer">FDIC Failed Bank List (United Fidelity Bank)</a> &bull; 
+                <a href="https://www.occ.gov/" target="_blank" rel="noopener noreferrer">Office of the Comptroller of the Currency (OCC)</a> &bull; 
+                <a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener noreferrer">US Bureau of Labor Statistics (CPI)</a> &bull; 
+                <a href="https://www.pmi.spglobal.com/" target="_blank" rel="noopener noreferrer">S&amp;P Global Eurozone Flash PMI</a> &bull; S&amp;P Global Ratings (Nvidia CreditWatch).
             </div>
         </section>
 
@@ -811,15 +862,15 @@
                                     <td><strong>USA (Normaliseret)</strong></td>
                                     <td class="num txt-red">39,8x</td>
                                     <td class="num">2,51&nbsp;%</td>
-                                    <td class="num">4,90&nbsp;%</td>
-                                    <td class="num txt-red">&minus;2,39&nbsp;%</td>
+                                    <td class="num">4,86&nbsp;%</td>
+                                    <td class="num txt-red">&minus;2,35&nbsp;%</td>
                                 </tr>
                                 <tr>
                                     <td><strong>USA (Trailing 12m)</strong></td>
                                     <td class="num txt-red">23,4x</td>
                                     <td class="num">4,27&nbsp;%</td>
-                                    <td class="num">4,90&nbsp;%</td>
-                                    <td class="num txt-red">&minus;0,63&nbsp;%</td>
+                                    <td class="num">4,86&nbsp;%</td>
+                                    <td class="num txt-red">&minus;0,59&nbsp;%</td>
                                 </tr>
                                 <tr>
                                     <td><strong>Europa (STOXX 600)</strong></td>
@@ -832,7 +883,7 @@
                         </table>
                     </div>
                     <p style="font-size: 0.78rem; color: #475569; margin: 12px 0 0 0;">
-                        <em>*Tysk 10Y Bund som eurozonens risikofrie anker.</em> Mens EU har en centralbank på pause og en stærk dollar som modvægt til Section 301-tolden, er USA fanget i et selvforstærkende krydspres.
+                        <em>*Tysk 10Y Bund som eurozonens risikofrie anker.</em> Mens EU har en centralbank på pause, lavere gældsafhængighed i industrien og en stærk dollar som modvægt til Section 301-tolden, er USA fanget i et selvforstærkende krydspres.
                     </p>
                 </div>
             </div>
@@ -909,8 +960,8 @@
                         <tr>
                             <td><strong>Guld (FTPL-Anker)</strong></td>
                             <td class="num txt-green">27&nbsp;% CB-reserver</td>
-                            <td class="num txt-green">$4.183+ / oz</td>
-                            <td>Stiger trods +1,95&nbsp;% realrente = prissætning af devaluering</td>
+                            <td class="num txt-green">$4.183+ (+1&nbsp;% uge)</td>
+                            <td>Stiger trods +1,95&nbsp;% realrente = prissætning af bankuro &amp; devaluering</td>
                         </tr>
                     </tbody>
                 </table>
