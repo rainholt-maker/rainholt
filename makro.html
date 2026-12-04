@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Makroøkonomi: Live Krak-Radar & Kvantitativ Analyse – Lasse Holt</title>
-    <meta name="description" content="Live markedsfeed og kvantitativ radar pr. 4. december 2026 (Uge 49): US Non-Farm Payrolls -6.000 job (-174.000 vs. konsensus), Nvidia -8,5 % på forsinket 10-Q, C25 rekord (2.040,44), Apollo AI Concentration, Nationalbankens stabilitetsrapport og Term Premium.">
+    <meta name="description" content="Live markedsfeed og kvantitativ radar pr. 4. december 2026 (Uge 49): US Non-Farm Payrolls -6.000 job, Nvidia -8,5 % på forsinket 10-Q, S&P rating-trappen (AA til AA-), C25 rekord (2.040,44) og Term Premium.">
     <style>
         :root {
             --primary: #1e3a8a;
@@ -236,6 +236,52 @@
         .log-list li { margin-bottom: 8px; line-height: 1.5; }
         .log-list li:last-child { margin-bottom: 0; }
 
+        /* FAKTABOKS: 10-Q & RATING-TRAPPEN */
+        .fact-box {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-left: 5px solid var(--primary);
+            border-radius: 8px;
+            padding: 22px 24px;
+            margin-bottom: 28px;
+        }
+        .fact-box h2 {
+            margin: 0 0 6px 0;
+            font-size: 1.2rem;
+            color: var(--dark);
+        }
+        .rating-ladder {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin: 16px 0;
+        }
+        @media (max-width: 820px) { .rating-ladder { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 500px) { .rating-ladder { grid-template-columns: 1fr; } }
+        .ladder-step {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-top: 3px solid var(--steel);
+            border-radius: 6px;
+            padding: 14px;
+        }
+        .ladder-step.step-warn { border-top-color: var(--warning); }
+        .ladder-step.step-danger { border-top-color: var(--danger); background: #fffafa; }
+        .ladder-grade {
+            font-family: monospace;
+            font-size: 0.95rem;
+            font-weight: 800;
+            color: var(--dark);
+            margin-bottom: 4px;
+            display: block;
+        }
+        .ladder-step p {
+            margin: 0;
+            font-size: 0.81rem;
+            color: #475569;
+            line-height: 1.45;
+        }
+
         /* FORMELBOKS */
         .formula-bar {
             background: #f8fafc;
@@ -416,569 +462,4 @@
             </div>
             <div class="tradingview-widget-container">
                 <div class="tradingview-widget-container__widget"></div>
-                <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
-                {
-                "symbols": [
-                    { "proName": "FOREXCOM:SPXUSD", "title": "S&P 500" },
-                    { "proName": "FOREXCOM:NSXUSD", "title": "Nasdaq 100" },
-                    { "proName": "CAPITALCOM:VIX", "title": "VIX (Frygt)" },
-                    { "proName": "NASDAQ:NVDA", "title": "Nvidia" },
-                    { "proName": "NASDAQ:TLT", "title": "US 20Y+ Bonds (TLT)" },
-                    { "proName": "CAPITALCOM:DXY", "title": "US Dollar (DXY)" },
-                    { "proName": "FX:EURUSD", "title": "EUR/USD" },
-                    { "proName": "OANDA:XAUUSD", "title": "Guld (XAU/USD)" }
-                ],
-                "showSymbolLogo": false,
-                "isTransparent": false,
-                "displayMode": "adaptive",
-                "colorTheme": "light",
-                "locale": "en"
-                }
-                </script>
-            </div>
-        </div>
-
-        <!-- INTERAKTIVE TRADINGVIEW GRAFER: VIX & US 10Y SIDE OM SIDE -->
-        <section class="tv-charts-grid">
-            <div class="tv-chart-box">
-                <div class="tv-chart-title">
-                    <span>VIX – Frygtens Indeks (Live)</span>
-                    <span class="tag">KNÆKPUNKT: &gt; 30 (STORM) / &gt; 45 (ORKAN)</span>
-                </div>
-                <div class="tv-chart-body">
-                    <div class="tradingview-widget-container" style="height:100%;width:100%">
-                        <div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div>
-                        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-                        {
-                        "autosize": true,
-                        "symbol": "CAPITALCOM:VIX",
-                        "interval": "60",
-                        "timezone": "Europe/Copenhagen",
-                        "theme": "light",
-                        "style": "2",
-                        "locale": "en",
-                        "hide_top_toolbar": false,
-                        "hide_legend": false,
-                        "allow_symbol_change": true,
-                        "save_image": false,
-                        "calendar": false,
-                        "support_host": "https://www.tradingview.com"
-                        }
-                        </script>
-                    </div>
-                </div>
-            </div>
-
-            <div class="tv-chart-box">
-                <div class="tv-chart-title">
-                    <span>US 10-Årig Statsrente (FRED: DGS10)</span>
-                    <span class="tag">KNÆKPUNKT: 5,25 – 5,50 %</span>
-                </div>
-                <div class="tv-chart-body">
-                    <div class="tradingview-widget-container" style="height:100%;width:100%">
-                        <div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div>
-                        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-                        {
-                        "autosize": true,
-                        "symbol": "FRED:DGS10",
-                        "interval": "D",
-                        "timezone": "Europe/Copenhagen",
-                        "theme": "light",
-                        "style": "2",
-                        "locale": "en",
-                        "hide_top_toolbar": false,
-                        "hide_legend": false,
-                        "allow_symbol_change": true,
-                        "save_image": false,
-                        "calendar": false,
-                        "support_host": "https://www.tradingview.com"
-                        }
-                        </script>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <div class="status-bar">
-            <span><strong>OPDATERET:</strong> FREDAG 4. DEC. 2026 (UGE 49)</span>
-            <span>US NON-FARM PAYROLLS &minus;6.000 JOB &bull; NVIDIA &minus;8,5&nbsp;% (10-Q FORSINKET) &bull; C25 REKORD 2.040,44</span>
-            <a href="arkiv.html" style="color: #7f1d1d; font-weight: 700; text-decoration: none;">Økonomisk Blog &rarr;</a>
-        </div>
-
-        <!-- TOP KPI STRIP -->
-        <section class="kpi-strip">
-            <div class="kpi-box">
-                <span class="kpi-lbl">US Non-Farm Payrolls</span>
-                <span class="kpi-val">&minus;6.000 job</span>
-                <span class="kpi-sub">&minus;78.000 revision (&minus;174k vs. kons.)</span>
-            </div>
-            <div class="kpi-box">
-                <span class="kpi-lbl">Nvidia (10-Q Forsinket)</span>
-                <span class="kpi-val">&minus;8,5&nbsp;% (Fre)</span>
-                <span class="kpi-sub">S&amp;P Watch (AA &rarr; AA-) &bull; AMD &minus;7&nbsp;%</span>
-            </div>
-            <div class="kpi-box">
-                <span class="kpi-lbl">US Gæld &amp; Underskud</span>
-                <span class="kpi-val">124,4&nbsp;% BNP</span>
-                <span class="kpi-sub">Underskud 7,1&nbsp;% &bull; Term Premium pres</span>
-            </div>
-            <div class="kpi-box" style="border-top-color: var(--safe);">
-                <span class="kpi-lbl">OMX C25 (Rekord Tors)</span>
-                <span class="kpi-val">2.040,44</span>
-                <span class="kpi-sub" style="color: var(--safe);">EU kerne-CPI: 2,4&nbsp;% (ECB råderum)</span>
-            </div>
-            <div class="kpi-box">
-                <span class="kpi-lbl">S&amp;P Normalisering</span>
-                <span class="kpi-val">3.202 (&minus;54&nbsp;%)</span>
-                <span class="kpi-sub">Normaliseret P/E: 39,8x</span>
-            </div>
-        </section>
-
-        <!-- SEKTION 0: UGE 49 STATUS (KONGETALLET, NVIDIA 10-Q & TRANSATLANTISK KLØFT) -->
-        <section class="quant-card accent-red">
-            <div class="section-head">
-                <h2>Uge 49 Status (4. dec.): Kongetallets Kollaps (&minus;6.000 Job) &amp; Nvidias 10-Q-Krise</h2>
-                <span class="section-badge">FEDS TAB-TAB-VALG (8.–9. DEC.)</span>
-            </div>
-            <p class="quant-sub">Den amerikanske økonomi rammes samtidigt af realøkonomisk opbremsning, politisk indblanding og regnskabsmæssige sprækker i AI-sektoren.</p>
-
-            <div class="live-log-grid">
-                <div class="log-box">
-                    <h3>A. Kongetallets Kollaps &amp; Feds Bakspejlsfælde</h3>
-                    <ul class="log-list">
-                        <li><strong>Non-Farm Payrolls (&minus;6.000 job i nov.):</strong> Mod ventet +90.000 samt <strong>&minus;78.000</strong> i nedjusteringer for de foregående måneder – samlet <strong>174.000 job svagere</strong> end konsensus (arbejdsløshed 4,0&nbsp;%).</li>
-                        <li><strong>Lag-effekten bider:</strong> Udhuling af reallønnen gennem 2026 har udtømt de amerikanske husholdningers købekraft.</li>
-                        <li><strong>Feds tab-tab-valg (8.–9. dec.):</strong> Med kerne-PCE over 3&nbsp;% risikerer Kevin Warsh enten at udløse en dyb recession ved at stramme ind i et faldende arbejdsmarked – eller miste inflations-troværdighed ved at blinke.</li>
-                        <li><strong>Statsfinanser &amp; Term Premium:</strong> Svagere skatteindtægter presser underskuddet op over <strong>7,1&nbsp;% af BNP</strong> (gæld 124,4&nbsp;%), hvilket fastholder pres på <strong>Term Premium</strong> trods svag vækst – præcis som Danmarks Nationalbank advarede om d. 1. dec.</li>
-                    </ul>
-                </div>
-
-                <div class="log-box">
-                    <h3>B. Nvidias Manglende 10-Q &amp; AI-Governance-Krise</h3>
-                    <ul class="log-list">
-                        <li><strong>Nvidia (&minus;8,5&nbsp;% fredag / AMD &minus;7&nbsp;%):</strong> Missede fristen for sin bindende kvartalsindberetning (<strong>10-Q</strong>), som rummer eventualforpligtelser og juridiske risici.</li>
-                        <li><strong>12 timers høring i Kongressen:</strong> Udvalgsformand Brian Mast kaldte Jensen Huangs svar om Kina og eksportkontrol dybt utilfredsstillende.</li>
-                        <li><strong>Politisk kapitalisme:</strong> Huang bekræftede, at vicepræsident <strong>J.D. Vance</strong> ringede direkte til Nvidias bestyrelse for at presse på for genindsættelsen. S&amp;P har Nvidia på overvågningsliste (AA &rarr; AA-).</li>
-                        <li><strong>Bredere AI- &amp; kryptotræthed:</strong> <em>WSJ</em> afslører, at OpenAI har misset salgsmål siden slut-Q3; Bitcoin faldt &gt;11&nbsp;% til ~$52.000 efter myndighedsadvarsel om AI-trussel mod kryptering.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="table-wrap">
-                <table class="data-table">
-                    <thead>
-                        <tr>
-                            <th>Dimension (Uge 49)</th>
-                            <th>Udvikling i USA</th>
-                            <th>Kontrast i Europa / Danmark</th>
-                            <th>Systemisk Betydning</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Arbejdsmarked &amp; Vækst</strong></td>
-                            <td class="txt-red"><strong>&minus;6.000 job</strong> i nov. + &minus;78.000 i revisioner; realløn udhulet</td>
-                            <td class="txt-green">Stabil beskæftigelse og lavere prispres på energi og fragt</td>
-                            <td>USA's vigtigste vækstmotor (forbruget) mister sit fundament</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Inflation &amp; Centralbank</strong></td>
-                            <td class="txt-red">Kerne-PCE &gt;3&nbsp;% låser Fed i stagflationær klemme</td>
-                            <td class="txt-green">Eurozonens kerneinflation nede på <strong>2,4&nbsp;%</strong> (samlet 3,7&nbsp;%)</td>
-                            <td>ECB har råderum til at skåne økonomien; Fed fanges af lag-effekten</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Tech &amp; Kreditrisiko</strong></td>
-                            <td class="txt-red">Nvidia &minus;8,5&nbsp;% (manglende 10-Q); OpenAI skuffer på salg</td>
-                            <td class="txt-green">Danske <strong>OMX C25</strong> slår historisk rekord torsdag i <strong>2.040,44</strong></td>
-                            <td>Kapital roterer fra US tech-gæld ind i europæisk industri og sundhed</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Statsgæld &amp; Term Premium</strong></td>
-                            <td class="txt-red">Underskud &gt;7,1&nbsp;% BNP; gæld 124,4&nbsp;%; T-bill-rulning</td>
-                            <td class="txt-green">Lavere gældskvoter og stærkere virksomhedsbalancer</td>
-                            <td><strong>Term Premium</strong> forbliver under opadgående pres i USA trods svag vækst</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <div class="source-footer">
-                <strong>Kilder (Uge 49):</strong> 
-                <a href="https://www.bls.gov/news.release/empsit.nr0.htm" target="_blank" rel="noopener noreferrer">US Bureau of Labor Statistics (Non-Farm Payrolls)</a> &bull; 
-                <a href="https://www.nationalbanken.dk/da/viden-og-nyheder/faste-publikationer-overblik/fast-finansiel-stabilitet" target="_blank" rel="noopener noreferrer">Danmarks Nationalbank: Finansiel stabilitet (1. dec. 2026)</a> &bull; 
-                <a href="https://www.apollo.com/wealth/insights-news/insights/daily-spark" target="_blank" rel="noopener noreferrer">Apollo / Torsten Slok: The AI Concentration Problem (4. dec. 2026)</a> &bull; 
-                <a href="https://www.sec.gov/edgar/searchedgar/companysearch" target="_blank" rel="noopener noreferrer">SEC EDGAR (Nvidia 10-Q)</a> &bull; Nasdaq OMX Copenhagen (C25).
-            </div>
-        </section>
-
-        <!-- SEKTION 1: S&P 500 NORMALISERINGSMATEMATIK -->
-        <section class="quant-card accent-red">
-            <div class="section-head">
-                <h2>1. S&amp;P 500 Værdiansættelse: Hvor Langt Er Der til "Normalt"? (&minus;54&nbsp;%)</h2>
-                <span class="section-badge">SHILLER / FRED / PAICE</span>
-            </div>
-            <p class="quant-sub">Amerikanske aktier er dyre på to akser samtidigt: både på P/E (23,4 mod gns. 18,4) og på indtjeningsandelen af økonomien (+70 % over gns.).</p>
-
-            <div class="formula-bar">
-                P/E<sub>norm</sub> = (P / E<sub>12m</sub>) &times; ( Indtjening/NGDP<sub>aktuel</sub> / Indtjening/NGDP<sub>gns.</sub> ) = 23,4 &times; 1,70 = <strong>39,8</strong>
-                <div class="formula-note">
-                    <strong>Regneøvelse fra referencekurs 6.910 (20/11/2026):</strong>
-                    Kun P/E &rarr; gns. (18,4): <strong>5.450 (&minus;21&nbsp;%)</strong> &nbsp;|&nbsp;
-                    Kun Indtjening/NGDP &rarr; gns. (100): <strong>4.060 (&minus;41&nbsp;%)</strong> &nbsp;|&nbsp;
-                    Begge led normaliseret: <strong>3.202 (&minus;54&nbsp;%)</strong>.
-                    <em>Historisk reference: Dot-com 2000–2002 faldt &minus;49&nbsp;%; Okt. 2007–forår 2008 faldt US tech &minus;24&nbsp;% før Lehman.</em>
-                </div>
-            </div>
-
-            <div class="chart-grid-2">
-                <div class="chart-panel">
-                    <h3>A. Afvigelse fra 1947–2026 Gennemsnit (Sort streg = normal)</h3>
-                    
-                    <div class="bar-row">
-                        <div class="bar-meta">
-                            <span>S&amp;P 500 Trailing P/E (12 mdr.)</span>
-                            <span class="val txt-red">23,4x <span class="hint">(gns. 18,4x &bull; +27&nbsp;%)</span></span>
-                        </div>
-                        <div class="bar-track">
-                            <div class="bar-fill bar-steel" style="width: 58.5%;"></div>
-                            <div class="ref-line" style="left: 46%;" title="Gennemsnit: 18,4"></div>
-                        </div>
-                    </div>
-
-                    <div class="bar-row">
-                        <div class="bar-meta">
-                            <span>Indtjening / Nominelt BNP (NGDP)</span>
-                            <span class="val txt-amber">170 <span class="hint">(gns. 100 &bull; +70&nbsp;%)</span></span>
-                        </div>
-                        <div class="bar-track">
-                            <div class="bar-fill bar-amber" style="width: 85%;"></div>
-                            <div class="ref-line" style="left: 50%;" title="Gennemsnit: 100"></div>
-                        </div>
-                    </div>
-
-                    <div class="bar-row">
-                        <div class="bar-meta">
-                            <span>Normaliseret P/E (ved normal indtjening)</span>
-                            <span class="val txt-red">39,8x <span class="hint">(gns. 17,2x &bull; +131&nbsp;%)</span></span>
-                        </div>
-                        <div class="bar-track">
-                            <div class="bar-fill bar-red" style="width: 99%;"></div>
-                            <div class="ref-line" style="left: 43%;" title="Gennemsnit: 17,2"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="chart-panel">
-                    <h3>B. S&amp;P 500 Indeksniveau ved Normalisering</h3>
-
-                    <div class="bar-row">
-                        <div class="bar-meta">
-                            <span>Referencekurs 20/11/2026</span>
-                            <span class="val">6.910</span>
-                        </div>
-                        <div class="bar-track"><div class="bar-fill bar-dark" style="width: 100%;"></div></div>
-                    </div>
-
-                    <div class="bar-row">
-                        <div class="bar-meta">
-                            <span>P/E tilbage på gns. (18,4)</span>
-                            <span class="val">5.450 <span class="hint">(&minus;21&nbsp;%)</span></span>
-                        </div>
-                        <div class="bar-track"><div class="bar-fill bar-steel-light" style="width: 78.9%;"></div></div>
-                    </div>
-
-                    <div class="bar-row">
-                        <div class="bar-meta">
-                            <span>Indtjening/NGDP tilbage på gns. (100)</span>
-                            <span class="val">4.060 <span class="hint">(&minus;41&nbsp;%)</span></span>
-                        </div>
-                        <div class="bar-track"><div class="bar-fill bar-steel" style="width: 58.8%;"></div></div>
-                    </div>
-
-                    <div class="bar-row">
-                        <div class="bar-meta">
-                            <span>Begge dele normaliseret</span>
-                            <span class="val txt-red">3.202 <span class="hint">(&minus;54&nbsp;%)</span></span>
-                        </div>
-                        <div class="bar-track"><div class="bar-fill bar-red" style="width: 46.3%;"></div></div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="source-footer">
-                <strong>Kilder:</strong> 
-                <a href="http://www.econ.yale.edu/~shiller/data.htm" target="_blank" rel="noopener noreferrer">Robert J. Shiller (Yale Data)</a> &bull; 
-                <a href="https://fred.stlouisfed.org/series/GDP" target="_blank" rel="noopener noreferrer">FRED Nominal GDP</a> &bull; 
-                <a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/" target="_blank" rel="noopener noreferrer">S&amp;P Dow Jones Indices</a> &bull; 
-                Model: Lars Christensen / <a href="https://paice.io" target="_blank" rel="noopener noreferrer">PAICE</a>.
-            </div>
-        </section>
-
-        <!-- SEKTION 2: TORSTEN SLOK (APOLLO) - DE 4 MAKRO-KLEMMER -->
-        <section class="quant-card accent-amber">
-            <div class="section-head">
-                <h2>2. Apollo / Torsten Slok: AI-Koncentration &amp; De Fire Strukturelle Klemmer</h2>
-                <span class="section-badge">THE DAILY SPARK (4. DEC. 2026)</span>
-            </div>
-            <p class="quant-sub">Opdateret med dagens Spark (4. dec.: <em>"The AI Concentration Problem"</em>) samt Apollos fire nøgletal for kredit- og gældspresset i USA.</p>
-
-            <div class="apollo-grid">
-                <div class="apollo-box">
-                    <span class="apollo-date">20. NOV 2026 &bull; AKTIVKLASSE-INVERSION</span>
-                    <h3>Kredit betaler mere end aktier (Første gang siden 2000'erne)</h3>
-                    <div class="bar-row">
-                        <div class="bar-meta"><span>US Investment Grade (All-in Yield)</span><span class="val txt-green">~6,0&nbsp;%</span></div>
-                        <div class="bar-track"><div class="bar-fill bar-green" style="width: 92%;"></div></div>
-                    </div>
-                    <div class="bar-row">
-                        <div class="bar-meta"><span>All-Equity REITs (Implied Cap Rate)</span><span class="val">~5,7&nbsp;%</span></div>
-                        <div class="bar-track"><div class="bar-fill bar-steel" style="width: 87%;"></div></div>
-                    </div>
-                    <div class="bar-row">
-                        <div class="bar-meta"><span>S&amp;P 500 (Forward Earnings Yield)</span><span class="val txt-red">~4,5&nbsp;%</span></div>
-                        <div class="bar-track"><div class="bar-fill bar-red" style="width: 69%;"></div></div>
-                    </div>
-                    <div class="bar-row">
-                        <div class="bar-meta"><span>3-mdr. US T-Bill (Risikofri)</span><span class="val">~4,0&nbsp;%</span></div>
-                        <div class="bar-track"><div class="bar-fill bar-dark" style="width: 61%;"></div></div>
-                    </div>
-                    <p class="apollo-note">Investorer får 1,5 %-point <em>mere</em> for sikker IG-kredit end for aktier – med langt lavere volatilitet.</p>
-                </div>
-
-                <div class="apollo-box">
-                    <span class="apollo-date">19. NOV &amp; 4. DEC 2026 &bull; AI CONCENTRATION PROBLEM</span>
-                    <h3>AI-investeringer driver 65&nbsp;% af USA's realvækst</h3>
-                    <div class="bar-row">
-                        <div class="bar-meta"><span>AI-investeringer (Software &amp; Computere)</span><span class="val txt-red">+1,3&nbsp;%-pt. (65&nbsp;%)</span></div>
-                        <div class="bar-track"><div class="bar-fill bar-red" style="width: 65%;"></div></div>
-                    </div>
-                    <div class="bar-row">
-                        <div class="bar-meta"><span>Resten af amerikansk økonomi</span><span class="val">+0,7&nbsp;%-pt. (35&nbsp;%)</span></div>
-                        <div class="bar-track"><div class="bar-fill bar-steel-light" style="width: 35%;"></div></div>
-                    </div>
-                    <p class="apollo-note">Når Nvidia misser 10-Q og OpenAI misser salgsmål, rammes selve den vækstmotor, der har båret 65&nbsp;% af USA's BNP-vækst.</p>
-                </div>
-
-                <div class="apollo-box">
-                    <span class="apollo-date">14. &amp; 16. NOV 2026 &bull; INFLATION &amp; STATSRENTER</span>
-                    <h3>Washingtons rentebyrde mere end fordoblet</h3>
-                    <div class="bar-row">
-                        <div class="bar-meta"><span>US Statens rentebyrde (Sommer 2020)</span><span class="val">$0,50T</span></div>
-                        <div class="bar-track"><div class="bar-fill bar-steel-light" style="width: 40%;"></div></div>
-                    </div>
-                    <div class="bar-row">
-                        <div class="bar-meta"><span>US Statens rentebyrde (Ultimo 2026)</span><span class="val txt-red">$1,25T (+150&nbsp;%)</span></div>
-                        <div class="bar-track"><div class="bar-fill bar-red" style="width: 100%;"></div></div>
-                    </div>
-                    <p class="apollo-note">Høje renter rammer nu primært statsbudgettet (7,1&nbsp;% underskud), mens arbejdsmarkedet samtidig bremser op (&minus;6.000 job).</p>
-                </div>
-
-                <div class="apollo-box">
-                    <span class="apollo-date">12. NOV 2026 &bull; REFINANSIERINGSKLEMME</span>
-                    <h3>Software-sektoren sidder fast i 2028-forfaldsmuren</h3>
-                    <div class="bar-row">
-                        <div class="bar-meta"><span>Resten af markedet (2028-mur nedbragt)</span><span class="val txt-green">&minus;22&nbsp;%</span></div>
-                        <div class="bar-track"><div class="bar-fill bar-green" style="width: 88%;"></div></div>
-                    </div>
-                    <div class="bar-row">
-                        <div class="bar-meta"><span>Software-selskaber (2028-mur nedbragt)</span><span class="val txt-red">&minus;10&nbsp;%</span></div>
-                        <div class="bar-track"><div class="bar-fill bar-red" style="width: 40%;"></div></div>
-                    </div>
-                    <p class="apollo-note">Højt gearede softwareselskaber kæmper med at rulle deres gæld over i et <em>higher-for-longer</em> rentemiljø.</p>
-                </div>
-            </div>
-
-            <div class="source-footer">
-                <strong>Kilde:</strong> Torsten Slok, Chief Economist, Apollo Global Management – <a href="https://www.apollo.com/wealth/insights-news/insights/daily-spark" target="_blank" rel="noopener noreferrer">The Daily Spark (senest 4. december 2026)</a>.
-            </div>
-        </section>
-
-        <!-- SEKTION 3: USA VS. EUROPA P/E-SKÆVHED -->
-        <section class="quant-card accent-blue">
-            <div class="section-head">
-                <h2>3. Transatlantisk Skævhed: USA (S&amp;P 500) vs. Europa (STOXX 600)</h2>
-                <span class="section-badge" style="background:#eff6ff; color:#1e3a8a; border-color:#bfdbfe;">P/E &amp; THE FED MODEL</span>
-            </div>
-            <p class="quant-sub">Sammenligning af P/E-multipler, implicit indtjeningsafkast (E/P) og aktierisikopræmie (ERP = E/P &minus; 10Y Statsrente).</p>
-
-            <div class="chart-grid-2">
-                <div class="chart-panel">
-                    <h3>A. P/E-Multipel (Pris pr. 1 enhed indtjening)</h3>
-
-                    <div class="bar-row">
-                        <div class="bar-meta">
-                            <span>USA – S&amp;P 500 (Normaliseret P/E)</span>
-                            <span class="val txt-red">39,8x <span class="hint">(Ekstrem overpris)</span></span>
-                        </div>
-                        <div class="bar-track"><div class="bar-fill bar-red" style="width: 99%;"></div></div>
-                    </div>
-
-                    <div class="bar-row">
-                        <div class="bar-meta">
-                            <span>USA – S&amp;P 500 (Trailing 12m P/E)</span>
-                            <span class="val txt-amber">23,4x</span>
-                        </div>
-                        <div class="bar-track"><div class="bar-fill bar-amber" style="width: 58.5%;"></div></div>
-                    </div>
-
-                    <div class="bar-row">
-                        <div class="bar-meta">
-                            <span>USA – Historisk gns. (1947–2026)</span>
-                            <span class="val">18,4x</span>
-                        </div>
-                        <div class="bar-track"><div class="bar-fill bar-steel-light" style="width: 46%;"></div></div>
-                    </div>
-
-                    <div class="bar-row">
-                        <div class="bar-meta">
-                            <span>Europa – STOXX Europe 600 (Trailing P/E)</span>
-                            <span class="val txt-green">14,5x <span class="hint">(&minus;38&nbsp;% rabat vs. US)</span></span>
-                        </div>
-                        <div class="bar-track"><div class="bar-fill bar-green" style="width: 36.3%;"></div></div>
-                    </div>
-                </div>
-
-                <div class="chart-panel">
-                    <h3>B. The Fed Model: Earnings Yield (E/P) vs. 10Y Rente</h3>
-                    <div class="table-wrap" style="margin: 0;">
-                        <table class="data-table">
-                            <thead>
-                                <tr>
-                                    <th>Marked</th>
-                                    <th class="num">P/E</th>
-                                    <th class="num">E/P</th>
-                                    <th class="num">10Y Rente</th>
-                                    <th class="num">ERP</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td><strong>USA (Normaliseret)</strong></td>
-                                    <td class="num txt-red">39,8x</td>
-                                    <td class="num">2,51&nbsp;%</td>
-                                    <td class="num">4,86&nbsp;%</td>
-                                    <td class="num txt-red">&minus;2,35&nbsp;%</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>USA (Trailing 12m)</strong></td>
-                                    <td class="num txt-red">23,4x</td>
-                                    <td class="num">4,27&nbsp;%</td>
-                                    <td class="num">4,86&nbsp;%</td>
-                                    <td class="num txt-red">&minus;0,59&nbsp;%</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>Europa (STOXX 600)</strong></td>
-                                    <td class="num txt-green">14,5x</td>
-                                    <td class="num">6,90&nbsp;%</td>
-                                    <td class="num">2,65&nbsp;%*</td>
-                                    <td class="num txt-green">+4,25&nbsp;%</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <p style="font-size: 0.78rem; color: #475569; margin: 12px 0 0 0;">
-                        <em>*Tysk 10Y Bund som eurozonens risikofrie anker.</em> Kapitalen roterer nu synligt ud af amerikansk tech og ind i europæisk industri og sundhed (C25 i rekord 2.040,44).
-                    </p>
-                </div>
-            </div>
-
-            <div class="source-footer">
-                <strong>Kilder:</strong> 
-                <a href="http://www.econ.yale.edu/~shiller/data.htm" target="_blank" rel="noopener noreferrer">Shiller Data</a> &bull; 
-                <a href="https://qontigo.com/index/sxxp/" target="_blank" rel="noopener noreferrer">STOXX Europe 600</a> &bull; 
-                <a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener noreferrer">FRED 10Y US Treasury</a>.
-            </div>
-        </section>
-
-        <!-- SEKTION 4: KREDITSPÆND (OAS) & SUVERÆN WAM-MATEMATIK -->
-        <section class="quant-card accent-dark">
-            <div class="section-head">
-                <h2>4. Kreditspænd (OAS-Inversion), WAM-Rollover &amp; Term Premium</h2>
-                <span class="section-badge">KREDITMARKED &amp; STATSGÆLD</span>
-            </div>
-            <p class="quant-sub">Når amerikanske skatteindtægter svigter ved &minus;6.000 job, presses statens T-bill-rulning (124,4&nbsp;% gæld/BNP) og <strong>Term Premium</strong> yderligere op.</p>
-
-            <div class="table-wrap">
-                <table class="data-table">
-                    <thead>
-                        <tr>
-                            <th>Selskab / Segment</th>
-                            <th class="num">Frit Cash Flow / Nøgletal</th>
-                            <th class="num">Ny Gæld / Behov</th>
-                            <th>Kreditmarkedets Signal (Dec 2026)</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Nvidia (10-Q Forsinket)</strong></td>
-                            <td class="num txt-red">&minus;8,5&nbsp;% (Fre)</td>
-                            <td class="num">S&amp;P Watch (AA &rarr; AA-)</td>
-                            <td>Manglende 10-Q + 12t Kongres-høring + J.D. Vance-indblanding</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Alphabet / Meta / Oracle</strong></td>
-                            <td class="num txt-red">&minus;$9,1B / &minus;$1,2B / &minus;$5,4B</td>
-                            <td class="num">$440B–$685B (2027)</td>
-                            <td>Meta 2056 OAS: <strong>+220 bps</strong> (+90 bps); Oracle &gt;8&nbsp;% rente</td>
-                        </tr>
-                        <tr>
-                            <td><strong>US Statsgæld (WAM 5,9 år)</strong></td>
-                            <td class="num txt-red">Underskud 7,1&nbsp;%</td>
-                            <td class="num">124,4&nbsp;% BNP ($10,7T/år)</td>
-                            <td>Faldende skattegrundlag rammer T-bill-rulning &amp; <strong>Term Premium</strong></td>
-                        </tr>
-                        <tr>
-                            <td><strong>US Regionalbanker (FDIC)</strong></td>
-                            <td class="num txt-red">7 bankkrak (2026)</td>
-                            <td class="num">United Fidelity $5,9B</td>
-                            <td>$2,6B nedslag på overtagne aktiver; $1,83B tab for FDIC (31&nbsp;%)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Frankrig / Japan</strong></td>
-                            <td class="num txt-red">FR 4,80&nbsp;% / JP 260&nbsp;%</td>
-                            <td class="num">FR 118&nbsp;% BNP</td>
-                            <td>Frankrig skrumper (&minus;0,1&nbsp;%); Japan sælger US Treasuries for JPY</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Guld / Bitcoin</strong></td>
-                            <td class="num">Guld +1&nbsp;% / BTC &minus;11&nbsp;%</td>
-                            <td class="num">BTC ~$52.000</td>
-                            <td>Guld fastholder ankerrolle; BTC ramt af AI-krypteringsadvarsel</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <div class="formula-bar" style="margin-top: 18px; margin-bottom: 0;">
-                (1) i<sub>t+1</sub><sup>w</sup> = [ (1 &minus; &alpha;)D<sub>t</sub>&middot;i<sub>t</sub><sup>w</sup> + (&alpha;D<sub>t</sub> + PD<sub>t</sub> + IE<sub>t</sub>)&middot;i<sub>t</sub><sup>m</sup> ] / D<sub>t+1</sub>
-                &nbsp;&nbsp;|&nbsp;&nbsp;
-                (2) &Delta;b<sub>t</sub> = (r<sub>t</sub><sup>w</sup> &minus; g<sub>t</sub>)b<sub>t</sub> + pd<sub>t</sub>
-                &nbsp;&nbsp;|&nbsp;&nbsp;
-                (3) D<sub>t</sub> / P<sub>t</sub> = &sum; E<sub>t</sub>[s<sub>t+j</sub>] / (1 + r)<sup>j</sup>
-            </div>
-
-            <div class="source-footer">
-                <strong>Kilder:</strong> 
-                <a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2" target="_blank" rel="noopener noreferrer">ICE BofA US High Yield OAS (FRED)</a> &bull; 
-                <a href="https://fred.stlouisfed.org/series/THREEFYTP10" target="_blank" rel="noopener noreferrer">FRED 10Y Term Premium (Kim-Wright)</a> &bull; 
-                <a href="https://fiscaldata.treasury.gov/" target="_blank" rel="noopener noreferrer">US Treasury Fiscal Data</a> &bull; 
-                <a href="https://www.nationalbanken.dk/da/viden-og-nyheder/faste-publikationer-overblik/fast-finansiel-stabilitet" target="_blank" rel="noopener noreferrer">Danmarks Nationalbank (1. dec. 2026)</a>.
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        &copy; 2026 Lasse Holt. Kvantitativ Makroøkonomisk Radar.
-    </footer>
-
-    <!-- GOOGLE TRANSLATE WIDGET SCRIPT -->
-    <script type="text/javascript">
-        function googleTranslateElementInit() {
-            new google.translate.TranslateElement({pageLanguage: 'da', includedLanguages: 'en,de,fr,es', layout: google.translate.TranslateElement.InlineLayout.SIMPLE}, 'google_translate_element');
-        }
-    </script>
-    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-
-</body>
-</html>
+                <script type="text/
