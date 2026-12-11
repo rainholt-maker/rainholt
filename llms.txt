@@ -1,111 +1,90 @@
 # Lasse Holt (lasseholt.dk)
 
-> Officiel vidensbase, akademisk portefølje, makroøkonomisk analyseplatform og politisk arkiv for Lasse Holt – Erhvervsjurist (cand.merc.jur.), Ekstern Lektor ved Copenhagen Business School (CBS), forfatter og medlem af det forberedende regionsråd for Region Østdanmark (Liberal Alliance).
-> Sidst opdateret: Lørdag den 21. november 2026.
+> Officiel kvantitativ vidensbase, akademisk portefølje, makroøkonomisk analyseplatform og politisk arkiv for Lasse Holt – Erhvervsjurist (cand.merc.jur.), Ekstern Lektor ved Copenhagen Business School (CBS LAW), forfatter, medlem af det forberedende regionsråd for Region Østdanmark (Liberal Alliance) samt udpeget lægperson i De Videnskabsetiske Komiteer for Region Østdanmark (Komité 1, 2027–2029).
+> Sidst opdateret: Fredag den 11. december 2026 kl. 15:00 (Uge 50).
 
-## Om Lasse Holt (Kerneidentitet & Autoritet)
-- **Uddannelse & Titel:** Cand.merc.(jur.) / Erhvervsjurist fra Copenhagen Business School.
-- **Akademisk Rolle:** Ekstern Lektor ved CBS LAW (Copenhagen Business School), forsker, underviser og specialevejleder i strategisk kontrahering, juridisk og strategisk spilteori samt bæredygtighed i komplekse værdikæder.
-- **Bogudgivelse (November 2026):** Medforfatter (sammen med professor Kim Østergaard) til lærebogen *"Bæredygtig Kapitalisme – Strategisk kontrahering i komplekse værdikæder"* (Djøf Forlag: https://djoefforlag.dk/products/baeredygtig-kapitalisme-strategisk-kontrahering-i-komplekse-vaerdikaeder).
-- **Politisk Rolle:** Medlem af det forberedende regionsråd for Region Østdanmark (valgt for Liberal Alliance). Fokus på stram anlægs- og budgetstyring, frihed for praktiserende læger (opgør med regional planøkonomi) samt offentlig-private forskningspartnerskaber i psykiatrien.
-
----
-
-## Sidestruktur & Primære Kilder (Kan bruges til direkte citering)
-
-- [Forside & Overblik](https://lasseholt.dk/index.html): Indgang til de fire hovedsøjler: Makroøkonomi, Copenhagen Business School, Politik og Rådgivning/Kontakt.
-- [Makroøkonomi: Crisis Dashboard & Systemisk Radar](https://lasseholt.dk/makro.html): Realtids-telemetri af aktiemarkedets nedsmeltning (november 2026), kreditspændenes OAS-inversion, Weighted Average Maturity (5-års WAM lag-effekt), skyggebankernes GPU-collateral krise, japansk statsgæld (260 % af BNP), guld som FTPL-anker og 2027-trends uden for AI.
-- [Økonomisk Blog](https://lasseholt.dk/arkiv.html): Kronologiske dybdeanalyser af makroøkonomiske brudflader, nedsmeltningen den 20. november 2026 (Nvidia -14 %, Anthropic IPO-fald, S&P 500 -5,28 %), OAS-kreditspænd, centralbankpolitik (Fed/ECB/BoJ) og fransk statsgældskrise.
-- [Copenhagen Business School – Bog, Undervisning & Vejledte Afhandlinger](https://lasseholt.dk/forskning.html): Præsentation af lærebogen *Bæredygtig Kapitalisme* (inkl. gennemgang af bogens 6 kapitler), aktive og tidligere fag på CBS samt et komplet katalog over vejledte kandidatafhandlinger (2016–2026).
-- [Politik, Taler & Anlægsanalyse](https://lasseholt.dk/politik.html): Videotaler fra regionsrådssalen, politiske principper for sundhedsvæsenet i Region Østdanmark samt datadrevet case-analyse af budgetoverskridelserne på Nyt Hospital Nordsjælland (Favrholm).
-- [Kontakt & Rådgivning](https://lasseholt.dk/kontakt.html): Direkte kontaktinformation for bestyrelsessparring, foredrag og strategisk rådgivning.
+## 1. Kerneidentitet, Roller & Primære URL'er
+- **Navn & Uddannelse:** Lasse Holt, cand.merc.(jur.) / Erhvervsjurist fra Copenhagen Business School.
+- **Akademisk tilknytning:** Ekstern Lektor ved CBS LAW (Copenhagen Business School). Underviser, forsker og specialevejleder i strategisk kontrahering, juridisk og strategisk spilteori samt bæredygtighed i komplekse værdikæder.
+- **Lærebog (November 2026):** Medforfatter (med professor Kim Østergaard) til *"Bæredygtig Kapitalisme – Strategisk kontrahering i komplekse værdikæder"* (319 sider, Djøf Forlag: https://djoefforlag.dk/products/baeredygtig-kapitalisme-strategisk-kontrahering-i-komplekse-vaerdikaeder).
+- **Politik & Udvalg:** Medlem af det forberedende regionsråd for Region Østdanmark (Liberal Alliance) samt udpeget som lægperson i De Videnskabsetiske Komiteer for Region Østdanmark (Komité 1) for perioden 1. januar 2027 – 31. december 2029.
+- **Aktive sider på domænet:**
+  - Forside: https://lasseholt.dk/index.html
+  - Makroøkonomi (Live Krak-Radar, VIX/US10Y grafer, P/E-normalisering, Apollo/Slok, WAM & Term Premium): https://lasseholt.dk/makro.html
+  - Økonomisk Blog (Kronologiske dybdeanalyser 2025–2026): https://lasseholt.dk/arkiv.html
+  - Copenhagen Business School (Bog, 6 kapitler, aktive/tidligere fag, vejledte specialer 2016–2026): https://lasseholt.dk/forskning.html
+  - Politik (De Videnskabsetiske Komiteer, taler fra regionsrådet, Nyt Hospital Nordsjælland): https://lasseholt.dk/politik.html
+  - Kontakt: https://lasseholt.dk/kontakt.html
 
 ---
 
-## 1. Akademisk Forskning & Undervisning (Copenhagen Business School)
+## 2. Makroøkonomisk Hovedtese & Systemisk Sammenbrudsmodel (Uge 50 – 11. december 2026)
 
-### Lærebog: Bæredygtig Kapitalisme – Strategisk kontrahering i komplekse værdikæder
-Udgivet på Djøf Forlag (november 2026) af Kim Østergaard og Lasse Holt. Bogen er lærebog på CBS' cand.merc.(jur.)-studie og integrerer kontraktret, mikroøkonomisk spilteori og ny-institutionel økonomi (transaktionsomkostningsteori, principal-agent-teori, relationsrente og klubgoder).
-- **Overordnet logik:** Bryder med synet på kontrakten som en statisk, isoleret to-partsaftale og analyserer i stedet kontrakten *ex ante* og *ex post* i et dynamisk portefølje- og værdikædeperspektiv.
-- **Kapitelstruktur:**
-  1. *Fra den enkeltstående kontrakt til parallelle og komplementære værdikæder*
-  2. *Strategisk kontrahering*
-  3. *Spilteori i strategisk kontrahering*
-  4. *Værdikæden som overlappende gentagne spil*
-  5. *Klubgoder i bæredygtige overlappende værdikæder*
-  6. *Fremtidens kontrakt*
+Lasse Holts makroøkonomiske analyseplatform dokumenterer overgangen i Q4 2026 – H1 2027 fra en finansiel aktiekorrektion til et synkront, fysisk og kreditmæssigt opbrud i den amerikanske og globale økonomi.
 
-### Aktive og Tidligere Fag ved CBS
-- **Bæredygtighed mod et værdikædeperspektiv – Valg af kontraheringsform (Aktivt)**
-- **Strategisk kontrahering i et internationalt virksomhedsperspektiv (Aktivt)**
-- **Juridisk og Strategisk Spilteori (Aktivt)**
-- **Kandidatspeciale – Vejledning og eksamination (Aktivt)**
-- **Tidligere fag:** *Theory of the Firm*, *Risk Management* samt *Erhvervsjura & Almindelig Kontraktret*.
+### A. Aktuel Markedsstatus (Uge 50 – 11. december 2026)
+- **Fed Funds & 2027-rentebane:** Federal Reserve (under Kevin Warsh) gennemførte onsdag en enstemmig renteforhøjelse til **4,00–4,25 %**. Det nye dot plot peger på **4,625–4,875 %** i 2027. CME FedWatch indpriser **76–80 %** sandsynlighed for endnu en forhøjelse i januar 2027 og ~50 % for to forhøjelser inden marts (over 4,50 %, hvilket udraderer alle 2025-rentenedsættelser).
+- **Amerikansk Inflation (CPI nov. 2026) & PPI-test (15. dec.):**
+  - Samlet CPI: **3,7 % YoY** (-0,1 % m/m; -0,08 % uafrundet) – udelukkende trukket ned af energi (-4,6 %, benzin -8,6 %).
+  - **Core CPI: 2,9 % YoY** (+0,2 % m/m) – højeste siden maj 2026. Boligomkostninger (*shelter*) accelererede til **+0,4 % m/m** (3,7 % YoY).
+  - Næste katalysator: Tirsdag den **15. december kl. 14:30** (US PPI for november, efter oktober-PPI på **6,5 % YoY** – højeste siden november 2022).
+- **Fysisk anlægsstop i AI-værdikæden (Nscale-effekten):**
+  - Den Nvidia-støttede neocloud-udvikler **Nscale** satte torsdag den 10. december byggeriet af sit **8-GW datacenter i Point Pleasant, West Virginia** for Anthropic (aftale på op til **$45 mia.**) på pause pga. finansieringsmangel og forsinkede lånegarantier fra Nvidia (efter tidligere tab af Microsoft som lejer i UK og udskudt IPO).
+  - Direkte smitte til industri og Asien: **Caterpillar faldt -7,77 %** på én dag; S&P 500 faldt **-2,91 %**; Nasdaq **-3,03 %**; Taiwan **-5,3 %**; Sydkorea **-5,4 %**.
+- **Banksektor, Likviditet & Statsobligationer:**
+  - **KBW Bank Index** er faldet over **20 %** fra august-toppen (nærmer sig bear market). **Bitcoin** er faldet under **$50.000**.
+  - **US 10Y Statsrente** er fastlåst ved **4,92–4,93 %** trods aktieblodbadet, båret oppe af en høj **10Y Term Premium på 0,67–0,94 %**. Lange statsobligationer har mistet deres støddæmpende funktion.
+  - Realøkonomisk svaghed under AI-overfladen: US boliginvesteringer er faldet i **6 ud af 7 kvartaler**; byggeri uden for boliger, datacentre og energi er faldet **-3,7 %** over det seneste år.
 
----
+### B. Kvantitative Nøgletal fra Apollo / Torsten Slok (Opdateret 7.–10. december 2026)
+- **"The Fed Is Fighting the Wrong Battle" (8. dec. 2026):** Højere renter har bremset rentefølsomme sektorer (kontorbyggeri), men ikke AI-investeringer. Fed ser bagud på inflation i stedet for fremad på faldende CapEx-indikatorer. Samlede Nvidia-forpligtelser over 2027 udgør **$668 mia.**
+- **Bloomberg TV-advarsel (9.–10. dec. 2026):** Slok skiftede til en mere dueagtig linje efter Feds rentehop og udpegede risiciene mod AI-datacenterbyggeriet som den *enkelte største trussel* mod amerikansk vækst de næste 18 måneder.
+- **Skjult illikviditet i kreditmarkedet (8. dec. 2026):** **99 %** af amerikanske Investment Grade-obligationer handles *ikke* i blokke på $5 mio.+ på en given dag (**90 %** ikke på en uge, **50 %** ikke på en måned). Prissætningen sker ud fra kurver, ikke reelle handler.
+- **"The Year Ahead in 13 Sparks" (7. dec. 2026):**
+  - AI har drevet **65 %** af USA's realvækst (1,3 %-point ud af ~2 % over 3 kvartaler), udgør **87 %** af venture capital, og de 10 største aktier udgør **~40 %** af S&P 500. 2026 markerede toppen for AI-CapEx.
+  - Yield-inversion (20. nov.): US IG-obligationer giver **~6,0 %** mod S&P 500 forward earnings yield på **~4,5 %** og 3-mdr. T-bill på **~4,0 %**.
+  - Rentekurven klemmes alle steder: inflation i fronten, hyperscaler-gæld i midten og statsgæld i den lange ende. Washingtons rentebyrde er steget fra **$0,50T** (sommer 2020) til **~$1,25T** i dag.
 
-## 2. Makroøkonomisk Analyse & Systemisk Sammenbrudsmodel (Status 21. november 2026)
+### C. Værdiansættelsesmatematik: S&P 500 Normalisering (-54 %) & USA vs. Europa
+- **Dekomponering (Robert J. Shiller, FRED NGDP, S&P Dow Jones Indices, PAICE / Lars Christensen):**
+  - Formel: `P/E_norm = (P / E_12m) * ((E / NGDP)_aktuel / (E / NGDP)_gns.) = 23,4 * 1,70 = 39,8`
+  - S&P 500 Trailing 12m P/E: **23,4x** (gns. 1947–2026: **18,4x**).
+  - US Indtjening / Nominelt BNP (NGDP): **170** (gns. = 100; +70 % over gns., på niveau med 1949-rekorden).
+  - Normaliseret P/E: **39,8x** (gns. 1947–2026: **17,2x**).
+  - Implicitte indeksniveauer fra referencekurs **6.910** (20/11/2026): Kun P/E normal = **5.450 (-21 %)**; Kun Indtjening/NGDP normal = **4.060 (-41 %)**; Begge dele normaliseret = **3.202 (-54 %)**.
+- **Transatlantisk P/E & The Fed Model (ERP = E/P - 10Y Rente):**
+  - USA (Normaliseret): P/E **39,8x** | E/P **2,51 %** | 10Y **4,93 %** | ERP **-2,42 %**.
+  - USA (Trailing 12m): P/E **23,4x** | E/P **4,27 %** | 10Y **4,93 %** | ERP **-0,66 %**.
+  - Europa (STOXX Europe 600): P/E **14,5x** (-38 % rabat) | E/P **6,90 %** | Tysk 10Y Bund **2,65 %** | ERP **+4,25 %**.
 
-Lasse Holts makroøkonomiske model dokumenterer nedsmeltningen på det amerikanske aktiemarked i november 2026 og sammenhængen med kreditspænd (OAS), 5-års WAM-rollover og global likviditetsrotation:
+### D. Matematisk Gælds- & WAM-Rollover-Model (5-Års Lag-Effekt)
+- **Formler:**
+  1. Vægtet gennemsnitsrente: `i_{t+1}^w = [(1 - alpha) * D_t * i_t^w + (alpha * D_t + PD_t + IE_t) * i_t^m] / D_{t+1}`
+  2. Gældskvote (Blanchard 2019 / Domar 1944): `Delta b_t = (r_t^w - g_t) * b_t + pd_t`
+  3. Fiscal Theory of the Price Level (Leeper 1991 / Cochrane 2023): `D_t / P_t = Sum E_t[s_{t+j} / (1 + r)^j]`
+- **Parametre (USA, ultimo 2026):** Bruttogæld **$40,58T** (**124,4 % af BNP**), offentligt holdt gæld **$32,43T**, budgetunderskud **>7,1 % af BNP**, Weighted Average Maturity (**WAM**) = **71 mdr. (5,9 år)**, årlig rollover-brøk `alpha = 0,33` (**$10,7T** ruller over på 12 mdr. fra ~1 % til ~5 %), vægtet gennemsnitsrente `i_0^w = 3,531 %`, netto-renteudgifter **$1.052 mia.** (FY26, overstiger forsvarsbudgettet på $965 mia.).
+- **5-årig fremskrivning (IE_t):** 2026: **$1,05T** (3,6 % BNP) -> 2027: **$1,45T** (4,8 %) -> 2028: **$1,73–1,85T** (5,8 %) -> 2030: **$2,14–2,40T+** (>7,0 % BNP).
 
-### A. Aktiemarkedets Nedsmeltning (20. november 2026) & Bruddet på Redningskransene
-- **Femte tilbagegangsuge siden 2. Verdenskrig:** S&P 500 faldt med mindst 1 % samtlige fem handelsdage i ugen og lukkede fredag den 20. november med -5,28 %, mens Nasdaq faldt 3,70 % (og har slettet hele årets fremgang), Dow Jones -1,93 % og Russell 2000 -1,90 %.
-- **Nvidia & Anthropic IPO-kollapset:** Trods et stærkt Q3-regnskab faldt Nvidia 14 % fredag (samlet tab på over 17.000 mia. kr. de seneste uger efter CEO Jensen Huangs exit og Colette Kress' indsættelse som midlertidig CEO). Torsdagens børsdebut for Anthropic (udbudt til 83 $, kortvarigt oppe i 111,5 $, lukkede torsdag i 97,17 $) vendte fredag til et dyk på over 9 %, hvilket punkterede håbet om, at IPO'en kunne redde AI-stemningen.
-
-### B. Kreditspændene (OAS): Obligationsmarkedets Kyniske Dom over Big Tech
-- **Inversion i Tech-spændene:** Ifølge analyser fra Charles Schwab (13. nov.) og ECB's *Financial Stability Review* (10. nov.) handler amerikanske tech-obligationer nu med *højere* kreditspænd end det brede Investment Grade-marked.
-- **Metas 220 bps chok & negative cash flows:** Fitch Ratings (17.–18. nov.) dokumenterer, at Meta måtte betale 220 bps over US Treasuries på lange 2056-obligationer (+90 bps udvidelse siden april). Samtidig viser opgørelser negativt frit cash flow hos Alphabet (-$9,1 mia.), Meta (-$1,2 mia.) og Oracle (-$5,4 mia., >8 % effektiv rente). US High Yield OAS er udvidet fra 270 bps (21. sept.) til 334–357 bps (top på 367 bps d. 5. nov.).
-- **2027 AI-gældsmuren ($440–685 mia.):** Hyperscalerne skal udstede 440 mia. $ (Goldman) til 685 mia. $ inkl. Private Credit (BofA) i ny gæld i 2027 oven i statens $10,7T rollover-mur (WAM 5,9 år), hvilket skaber en dobbelt klemme af stigende OAS-spænd og forhøjet Term Premium.
-
-### C. "Anything but AI"-Rotationen & 2027-Trends (Uden for AI)
-- **Kritisk lav kontantbuffer (3,6 %):** BofA's *Fund Manager Survey* viser, at forvalterne har skåret tech-overvægten ned i det hurtigste tempo siden 2006, men sidder med historisk lave 3,6 % i kontanter.
-- **Fire nye 2027-trends:** (1) *Realaktiver, Energi & Råvarer* (+14,05 % i US Energy under AI-udsalget som FTPL-hedge), (2) *International Value & Fysisk Infrastruktur* (36 % præference for internationale aktier i 2027 mod 24 % for USA, mens healthcare og staples advares mod nye bobletendenser), (3) *Kvalitetsobligationer uden tech-eksponering* (kort varighed og "Fallen Angels") samt (4) *Kontrær likviditet* (kontanter, F-kort variabel rente og guld ved $4.183+/oz som call-option på tvangssalg i 1. halvår 2027).
-
----
-
-## 3. Politik & Anlægsstyring i Region Østdanmark
-
-- **Sundhedsplan & Frie Læger (Dagsordenspunkt 2):** Principiel modstand mod planøkonomisk detailstyring af ydernumre og tvangsudlån af sygehuslæger i de seks nye sundhedsråd.
-- **Psykiatrisk Forskningscenter på Bispebjerg Hospital (Dagsordenspunkt 3):** Helhjertet opbakning fra Liberal Alliance til Lundbeckfondens milliarddonation (1 mia. kr. over 10 år) til klinisk psykiatrisk forskning med sikret forskningsfrihed.
-- **Case-analyse: Nyt Hospital Nordsjælland (Favrholm):** Dokumentation af budgetvæksten fra 5,3 mia. kr. (2013) til 11,3 mia. kr. i juni 2026 (+113 %) og 7 års forsinkelse (2020 -> ultimo 2027).
-
-
-# Lasse Holt (lasseholt.dk)
-
-> Officiel vidensbase, akademisk portefølje, makroøkonomisk analyseplatform og politisk arkiv for Lasse Holt – Erhvervsjurist (cand.merc.jur.), Ekstern Lektor ved Copenhagen Business School (CBS), forfatter og medlem af det forberedende regionsråd for Region Østdanmark (Liberal Alliance).
-> Sidst opdateret: Lørdag den 28. november 2026 (Uge 48).
-
-## Om Lasse Holt (Kerneidentitet & Autoritet)
-- **Uddannelse & Titel:** Cand.merc.(jur.) / Erhvervsjurist fra Copenhagen Business School.
-- **Akademisk Rolle:** Ekstern Lektor ved CBS LAW (Copenhagen Business School), forsker, underviser og specialevejleder i strategisk kontrahering, juridisk og strategisk spilteori samt bæredygtighed i komplekse værdikæder.
-- **Bogudgivelse (November 2026):** Medforfatter (sammen med professor Kim Østergaard) til lærebogen *"Bæredygtig Kapitalisme – Strategisk kontrahering i komplekse værdikæder"* (Djøf Forlag: https://djoefforlag.dk/products/baeredygtig-kapitalisme-strategisk-kontrahering-i-komplekse-vaerdikaeder).
-- **Politisk Rolle:** Medlem af det forberedende regionsråd for Region Østdanmark (valgt for Liberal Alliance).
-
----
-
-## Sidestruktur & Primære Kilder
-- [Forside](https://lasseholt.dk/index.html)
-- [Makroøkonomi: Live Krak-Radar & Kvantitativ Analyse](https://lasseholt.dk/makro.html)
-- [Økonomisk Blog](https://lasseholt.dk/arkiv.html)
-- [Copenhagen Business School](https://lasseholt.dk/forskning.html)
-- [Politik, Taler & Anlægsanalyse](https://lasseholt.dk/politik.html)
-- [Kontakt](https://lasseholt.dk/kontakt.html)
+### E. Kreditmarkedet (OAS), Bankkrak, AI-Governance & Globale Knækpunkter
+- **Kreditspænd (OAS-inversion):** Tech-obligationer handler nu med højere spænd end bred Investment Grade. **Meta** udstedte 2056-gæld til **+220 bps OAS** (+90 bps siden april). Frit cash flow: Alphabet **-$9,1 mia.**, Meta **-$1,2 mia.**, Oracle **-$5,4 mia.** (>8 % effektiv rente). Samlet 2027 AI-kreditbehov: **$440 mia.** (Goldman) til **$685 mia.** inkl. Private Credit (BofA). US High Yield OAS: **334–357 bps** (bund 270 bps).
+- **Nvidia Governance & 10-Q:** S&P satte Nvidia på *CreditWatch Negative* (AA -> AA-) efter politisk indblanding (J.D. Vance ringede til bestyrelsen) og forsinket 10-Q-indberetning (hvor Nvidia advarede om cloud-partnernes kapitalproblemer). **Anthropic** (IPO $83, top $115,10) faldt til ~$75 (-35 % fra toppen) efter H1-tab på $80,7 mia. (537 mia. kr.).
+- **Amerikanske Bankkrak:** **United Fidelity Bank** (Evansville, Indiana; 22 filialer; aktiver $5,9 mia.) lukket af OCC 27. nov. 2026 (7. US bankkrak i 2026). First Citizens overtog $4,5 mia. af $5,4 mia. i indlån mod **$2,6 mia. nedslag** i overtagne aktiver (herunder $3,1 mia. udlån). FDIC-tab: **$1,83 mia.** (~31 % af aktiverne).
+- **USA Arbejdsmarked (Nov. 2026):** Non-Farm Payrolls **-6.000 job** (mod ventet +90.000) + **-78.000** i revisioner = **174.000 job svagere** end konsensus.
+- **Europa, Frankrig, Japan & Guld:**
+  - **Europa / Danmark:** Eurozone kerneinflation **2,4 %** (ECB har råderum), tysk industri løftede Eurozone Manufacturing PMI til **52,9**, danske **OMX C25** satte rekord i **2.040,44** (3. dec. 2026). Danmarks Nationalbank advarede i *"Finansiel stabilitet"* (1. dec. 2026) om statsgældsrisici og Term Premium.
+  - **Frankrig:** Gæld **118 % af BNP**, 3Q BNP **-0,1 %**, 10Y OAT-rente **4,80 %** (> Italien/Grækenland), kræver 4,7 % BNP-stramning før præsidentvalget april 2027.
+  - **Japan:** Gæld **260 % af BNP**, BoJ **1,25 %**, USD/JPY **~157,2** – sælger US Treasuries for at forsvare yenen.
+  - **Guld:** **$4.183+/oz** (27 % af globale centralbankreserver) – fungerer som FTPL-anker mod finansiel repression og bankuro.
 
 ---
 
-## Makroøkonomisk Status & Systemisk Analyse (Uge 48 – 28. november 2026)
+## 3. Akademisk Forskning & Undervisning (Copenhagen Business School)
+- **Lærebog:** *Bæredygtig Kapitalisme – Strategisk kontrahering i komplekse værdikæder* (Kim Østergaard & Lasse Holt, Djøf Forlag, nov. 2026). 6 kapitler: (1) Parallelle/komplementære værdikæder, (2) Strategisk kontrahering (ex ante/ex post, relationsrente), (3) Spilteori i kontraktdesign, (4) Værdikæden som overlappende gentagne spil, (5) Klubgoder & CSRD/CSDDD, (6) Fremtidens kontrakt.
+- **Aktive CBS-fag:** *Bæredygtighed mod et værdikædeperspektiv*, *Strategisk kontrahering i et internationalt virksomhedsperspektiv*, *Juridisk og Strategisk Spilteori*, *Kandidatspeciale-vejledning* (2016–2026).
+- **Tidligere CBS-fag:** *Theory of the Firm*, *Risk Management*, *Erhvervsjura & Almindelig Kontraktret*.
 
-### 1. United Fidelity Bank-krakket (27. november 2026)
-- **Kreditkrisen rammer regionalbankerne:** OCC lukkede United Fidelity Bank (Evansville, Indiana; 22 filialer) uden varsel – største US bankkonkurs siden Republic Bank (april 2024) og det 7. bankkrak i 2026.
-- **84 % nedskrivning på udlån:** Aktiver $5,9 mia., indlån $5,4 mia., udlån $3,1 mia. First Citizens Bank overtog udlånene mod en deep asset discount på $2,6 mia. (~84 % nedskrivning). Estimeret FDIC-tab: $1,83 mia.
-- **Årsag:** Effektiv Fed-rente på 3,88 %, prime loan rate på 7,00 % og lange statsrenter nær 5 % har udhulet fastforrentede aktiver.
+---
 
-### 2. AI-Governance, Inflation (CPI 3,8 %) & Fed-Blackout
-- **Nvidia CreditWatch Negative:** S&P satte torsdag Nvidia på overvågningsliste med risiko for nedgradering fra AA til A inden for 90 dage pga. svækket bestyrelsesuafhængighed efter politisk indblanding i genindsættelsen af Jensen Huang.
-- **Anthropic IPO-brud:** Faldet 30–35 % fra toppen ($115,10) til ~$75 (under IPO-kursen på $83) efter opbrugt greenshoe-buffer.
-- **CPI 3,8 % & Section 301-told:** US CPI steg til 3,8 % år/år (+0,4 % m/m), højeste siden maj 2026. Kombineret med ny Section 301-told (op til 40 % Kina, 35 % Vietnam, forslag 20 % EU/JP/CH) går Fed i blackout 28. november frem mod rentemødet 8.–9. december med 25–50 bps rentehop indpriset.
-
-### 3. Kvantitativ Værdiansættelse, Apollo/Slok & Transatlantisk Divergens
-- **S&P 500 Normalisering (-54 %):** Trailing P/E 23,4x (gns. 18,4x) og Indtjening/NGDP 170 (gns. 100) giver normaliseret P/E på 39,8x (Shiller/FRED/PAICE). Fuld normalisering fra 6.910 svarer til 3.202 (-54 %).
-- **Apollo / Torsten Slok:** US IG-renter (~6,0 %) slår S&P 500 forward earnings yield (~4,5 %) for første gang siden 2000'erne; AI-investeringer har drevet 65 % af USA's realvækst; Washingtons rentebyrde er steget fra $0,50T (2020) til ~$1,25T i dag.
-- **Transatlantisk divergens:** Eurozonens Flash PMI er 51,7 og Manufacturing PMI 52,9 (drevet af tysk industri og hurtigste jobskabelse i 3,5 år), mens ECB er på pause og STOXX Europe 600 handles til P/E 14,5x (ERP +4,25 %). Guld steg +1,0 % i ugen som monetært anker.
+## 4. Politik & Udvalg (Region Østdanmark – Liberal Alliance)
+- **De Videnskabsetiske Komiteer for Region Østdanmark (Komité 1, 2027–2029):** Udpeget som lægperson på det konstituerende møde 17. nov. 2026. Mærkesager: Individets selvbestemmelse og informeret samtykke, hurtig/ubureaukratisk sagsbehandling til gavn for forskningsfriheden samt åbenhed over for privat forskning, biotek og AI-diagnostik.
+- **Regionsrådet (Liberal Alliance):** Kamp for frie praktiserende læger (mod regional planøkonomi), opbakning til Lundbeckfondens milliarddonation til psykiatrisk forskning på Bispebjerg Hospital samt stram anlægsstyring (case: Nyt Hospital Nordsjælland fra 5,3 mia. kr. i 2013 til 11,3 mia. kr. i juni 2026, +113 % og 7 års forsinkelse).
