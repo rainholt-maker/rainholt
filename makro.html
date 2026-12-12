@@ -91,4 +91,850 @@
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 18px;
-            margin-bottom:
+            margin-bottom: 24px;
+        }
+        @media (max-width: 820px) { .tv-charts-grid { grid-template-columns: 1fr; } }
+        .tv-chart-box {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+        }
+        .tv-chart-title {
+            background: #f1f5f9;
+            padding: 8px 14px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--dark);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .tv-chart-title span.tag { font-family: monospace; font-size: 0.72rem; color: var(--danger); }
+        .tv-chart-body { height: 360px; width: 100%; }
+
+        .status-bar {
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            border-left: 4px solid var(--danger);
+            border-radius: 4px;
+            padding: 10px 16px;
+            margin-bottom: 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 0.84rem;
+            color: #7f1d1d;
+            font-family: monospace;
+        }
+        .status-links { display: flex; gap: 16px; flex-wrap: wrap; }
+        .status-links a { color: #7f1d1d; font-weight: 700; text-decoration: none; }
+        .status-links a:hover { text-decoration: underline; }
+
+        /* TOP KPI STRIP */
+        .kpi-strip {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+        @media (max-width: 900px) { .kpi-strip { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 500px) { .kpi-strip { grid-template-columns: 1fr; } }
+        .kpi-box {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-top: 3px solid var(--danger);
+            border-radius: 6px;
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .kpi-lbl { font-size: 0.69rem; font-weight: 700; text-transform: uppercase; color: #64748b; letter-spacing: 0.3px; }
+        .kpi-val { font-family: monospace; font-size: 1.2rem; font-weight: 800; color: var(--dark); margin: 4px 0; white-space: nowrap; }
+        .kpi-sub { font-size: 0.74rem; font-weight: 600; color: var(--danger); line-height: 1.35; }
+
+        /* KORT & SEKTIONER */
+        .quant-card {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 26px;
+            margin-bottom: 28px;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+        }
+        .quant-card.accent-red { border-left: 5px solid var(--danger); }
+        .quant-card.accent-blue { border-left: 5px solid var(--primary); }
+        .quant-card.accent-amber { border-left: 5px solid var(--warning); }
+        .quant-card.accent-dark { border-left: 5px solid var(--dark); }
+
+        .section-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+        .quant-card h2 { margin: 0; font-size: 1.32rem; color: var(--dark); letter-spacing: -0.3px; }
+        .section-badge {
+            font-family: monospace;
+            font-size: 0.74rem;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: 4px;
+            background: var(--danger-bg);
+            color: var(--danger);
+            border: 1px solid #fecaca;
+            white-space: nowrap;
+        }
+        .section-badge.blue {
+            background: #eff6ff;
+            color: var(--primary);
+            border-color: #bfdbfe;
+        }
+        .quant-sub { font-size: 0.9rem; color: #475569; margin: 0 0 18px 0; }
+
+        /* UGE 50 LOG GRID */
+        .live-log-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+        @media (max-width: 780px) { .live-log-grid { grid-template-columns: 1fr; } }
+        .log-box {
+            background: #fcfcfd;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 18px;
+        }
+        .log-box h3 {
+            margin: 0 0 10px 0;
+            font-size: 0.98rem;
+            color: var(--dark);
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 6px;
+        }
+        .log-box p { margin: 0 0 10px 0; font-size: 0.88rem; color: #334151; line-height: 1.55; }
+        .log-box p:last-child { margin-bottom: 0; }
+
+        /* TEORETISK RAMMEVÆRK (SEPARAT AFSNIT) */
+        .theory-prose-block {
+            background: #fcfcfd;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 20px 22px;
+            margin-bottom: 16px;
+        }
+        .theory-prose-block h3 {
+            margin: 0 0 8px 0;
+            font-size: 1.04rem;
+            color: var(--dark);
+        }
+        .theory-prose-block p {
+            margin: 0 0 10px 0;
+            font-size: 0.91rem;
+            color: #334151;
+            line-height: 1.65;
+        }
+        .theory-prose-block p:last-child { margin-bottom: 0; }
+        .theory-tag {
+            font-family: monospace;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--primary);
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .trigger-verdict {
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            border-left: 4px solid var(--danger);
+            border-radius: 6px;
+            padding: 18px 20px;
+            margin-top: 18px;
+            font-size: 0.91rem;
+            color: #7f1d1d;
+            line-height: 1.6;
+        }
+
+        /* FORMELBOKS */
+        .formula-bar {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 14px 18px;
+            margin: 0 0 20px 0;
+            font-family: "Cambria Math", "Georgia", serif;
+            font-size: 1.12rem;
+            color: var(--dark);
+            text-align: center;
+        }
+        .formula-note {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 0.82rem;
+            color: #475569;
+            margin-top: 10px;
+            border-top: 1px dashed #cbd5e1;
+            padding-top: 10px;
+            text-align: left;
+            line-height: 1.55;
+        }
+
+        /* GRAF-PANELER */
+        .chart-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+        @media (max-width: 820px) { .chart-grid-2 { grid-template-columns: 1fr; } }
+        .chart-panel {
+            background: #fcfcfd;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 18px 20px;
+        }
+        .chart-panel h3 {
+            margin: 0 0 16px 0;
+            font-size: 0.94rem;
+            color: var(--dark);
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 8px;
+        }
+
+        .bar-row { margin-bottom: 15px; }
+        .bar-row:last-child { margin-bottom: 0; }
+        .bar-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+            font-size: 0.83rem;
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 5px;
+        }
+        .bar-meta .val { font-family: monospace; font-weight: 800; white-space: nowrap; }
+        .bar-meta .hint { font-weight: 400; color: #64748b; font-size: 0.78rem; }
+        .bar-track {
+            width: 100%;
+            height: 14px;
+            background: #e2e8f0;
+            border-radius: 3px;
+            position: relative;
+            overflow: hidden;
+        }
+        .bar-fill { height: 100%; border-radius: 3px 0 0 3px; }
+        .bar-dark { background: #1e293b; }
+        .bar-steel { background: #64829c; }
+        .bar-steel-light { background: #93aec5; }
+        .bar-red { background: #b91c1c; }
+        .bar-green { background: #059669; }
+        .bar-amber { background: #d97706; }
+
+        .ref-line { position: absolute; top: 0; bottom: 0; width: 2px; background: #0f172a; z-index: 4; }
+
+        /* APOLLO 4-KORT GRID */
+        .apollo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+        @media (max-width: 780px) { .apollo-grid { grid-template-columns: 1fr; } }
+        .apollo-box {
+            background: #fcfcfd;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 18px;
+        }
+        .apollo-date {
+            font-family: monospace;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #64748b;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 4px;
+        }
+        .apollo-box h3 { margin: 0 0 10px 0; font-size: 0.98rem; color: var(--dark); }
+        .apollo-note { font-size: 0.84rem; color: #475569; margin: 10px 0 0 0; line-height: 1.5; }
+
+        /* TABELLER */
+        .table-wrap { overflow-x: auto; margin: 10px 0; }
+        table.data-table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+        table.data-table th, table.data-table td {
+            padding: 9px 10px;
+            border-bottom: 1px solid #e2e8f0;
+            text-align: left;
+            vertical-align: top;
+        }
+        table.data-table th {
+            background: #f1f5f9;
+            font-weight: 700;
+            color: var(--dark);
+            font-size: 0.74rem;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+        }
+        .num { font-family: monospace; font-weight: 700; white-space: nowrap; text-align: right; }
+        table.data-table th.num { text-align: right; }
+        .txt-red { color: var(--danger); }
+        .txt-green { color: var(--safe); }
+        .txt-amber { color: var(--warning); }
+
+        .source-footer {
+            margin-top: 18px;
+            padding-top: 12px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.78rem;
+            color: #64748b;
+            line-height: 1.55;
+        }
+        .source-footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
+        .source-footer a:hover { text-decoration: underline; }
+
+        footer { text-align: center; margin-top: 50px; font-size: 0.82rem; color: #94a3b8; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Makroøkonomi: Kvantitativ Radar</h1>
+        <div class="subtitle">Live Markedsfeed • Interaktive Grafer (VIX &amp; US 10Y) • Værdiansættelse (P/E) • Teoretisk Rammeværk</div>
+        <nav>
+            <a href="index.html">&larr; Forside</a>
+            <a href="makro.html" style="color: var(--primary); border-bottom: 2px solid var(--primary);">Makroøkonomi</a>
+            <a href="forskning.html">Copenhagen Business School</a>
+            <a href="arkiv.html">Økonomisk Blog</a>
+            <a href="politik.html">Politik</a>
+            <a href="kontakt.html">Kontakt</a>
+            <div class="language-selector" id="google_translate_element"></div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- LIVE MARKEDSFEED -->
+        <div class="live-ticker-container">
+            <div class="live-ticker-header">
+                <span><span class="live-dot"></span>LIVE MARKEDSFEED: INDEKS, VIX, NVIDIA, DOLLAR &amp; GULD</span>
+                <span>REALTIDSDATA (TRADINGVIEW)</span>
+            </div>
+            <div class="tradingview-widget-container">
+                <div class="tradingview-widget-container__widget"></div>
+                <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+                {
+                "symbols": [
+                    { "proName": "FOREXCOM:SPXUSD", "title": "S&P 500" },
+                    { "proName": "FOREXCOM:NSXUSD", "title": "Nasdaq 100" },
+                    { "proName": "CAPITALCOM:VIX", "title": "VIX (Frygt)" },
+                    { "proName": "NASDAQ:NVDA", "title": "Nvidia" },
+                    { "proName": "NASDAQ:TLT", "title": "US 20Y+ Bonds (TLT)" },
+                    { "proName": "CAPITALCOM:DXY", "title": "US Dollar (DXY)" },
+                    { "proName": "FX:EURUSD", "title": "EUR/USD" },
+                    { "proName": "OANDA:XAUUSD", "title": "Guld (XAU/USD)" }
+                ],
+                "showSymbolLogo": false,
+                "isTransparent": false,
+                "displayMode": "adaptive",
+                "colorTheme": "light",
+                "locale": "en"
+                }
+                </script>
+            </div>
+        </div>
+
+        <!-- INTERAKTIVE TRADINGVIEW GRAFER: VIX & US 10Y -->
+        <section class="tv-charts-grid">
+            <div class="tv-chart-box">
+                <div class="tv-chart-title">
+                    <span>VIX – Frygtens Indeks (Live)</span>
+                    <span class="tag">KNÆKPUNKT: &gt; 30 (STORM) / &gt; 45 (ORKAN)</span>
+                </div>
+                <div class="tv-chart-body">
+                    <div class="tradingview-widget-container" style="height:100%;width:100%">
+                        <div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div>
+                        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+                        {
+                        "autosize": true,
+                        "symbol": "CAPITALCOM:VIX",
+                        "interval": "60",
+                        "timezone": "Europe/Copenhagen",
+                        "theme": "light",
+                        "style": "2",
+                        "locale": "en",
+                        "hide_top_toolbar": false,
+                        "hide_legend": false,
+                        "allow_symbol_change": true,
+                        "save_image": false,
+                        "calendar": false,
+                        "support_host": "https://www.tradingview.com"
+                        }
+                        </script>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tv-chart-box">
+                <div class="tv-chart-title">
+                    <span>US 10-Årig Statsrente (FRED: DGS10)</span>
+                    <span class="tag">KNÆKPUNKT: 5,25 – 5,50 %</span>
+                </div>
+                <div class="tv-chart-body">
+                    <div class="tradingview-widget-container" style="height:100%;width:100%">
+                        <div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div>
+                        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+                        {
+                        "autosize": true,
+                        "symbol": "FRED:DGS10",
+                        "interval": "D",
+                        "timezone": "Europe/Copenhagen",
+                        "theme": "light",
+                        "style": "2",
+                        "locale": "en",
+                        "hide_top_toolbar": false,
+                        "hide_legend": false,
+                        "allow_symbol_change": true,
+                        "save_image": false,
+                        "calendar": false,
+                        "support_host": "https://www.tradingview.com"
+                        }
+                        </script>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="status-bar">
+            <span><strong>OPDATERET:</strong> LØRDAG 12. DEC. 2026 (UGE 50) &bull; FED: 4,00–4,25&nbsp;%</span>
+            <div class="status-links">
+                <a href="#teori">Teoretisk Rammeværk &amp; Trigger-Tjekliste &darr;</a>
+                <a href="arkiv.html">Økonomisk Blog &rarr;</a>
+            </div>
+        </div>
+
+        <!-- TOP KPI STRIP -->
+        <section class="kpi-strip">
+            <div class="kpi-box">
+                <span class="kpi-lbl">Fed Funds Styringsrente</span>
+                <span class="kpi-val">4,00–4,25&nbsp;%</span>
+                <span class="kpi-sub">76–80&nbsp;% chance for hop i januar</span>
+            </div>
+            <div class="kpi-box">
+                <span class="kpi-lbl">US CPI / Kerne-CPI</span>
+                <span class="kpi-val">3,7&nbsp;% / 2,9&nbsp;%</span>
+                <span class="kpi-sub">62&nbsp;% af kurven over 2&nbsp;% (Shelter +0,4&nbsp;%)</span>
+            </div>
+            <div class="kpi-box">
+                <span class="kpi-lbl">10Y Rente &amp; Term Premium</span>
+                <span class="kpi-val">4,93&nbsp;% / +0,8&nbsp;%</span>
+                <span class="kpi-sub">Obligationer agerer ikke sikker havn</span>
+            </div>
+            <div class="kpi-box">
+                <span class="kpi-lbl">Fysisk AI-Stop (Nscale)</span>
+                <span class="kpi-val">8 GW Pauseret</span>
+                <span class="kpi-sub">West Virginia ($45B) &bull; CAT &minus;7,8&nbsp;%</span>
+            </div>
+            <div class="kpi-box">
+                <span class="kpi-lbl">US Banker (KBW Indeks)</span>
+                <span class="kpi-val">&minus;20&nbsp;% fra top</span>
+                <span class="kpi-sub">Kreditkanalen strammer til</span>
+            </div>
+        </section>
+
+        <!-- SEKTION 0: UGE 50 STATUS -->
+        <section class="quant-card accent-red">
+            <div class="section-head">
+                <h2>Uge 50 Status (12. dec.): Fra Papirkrise til Fysisk Byggestop &amp; Klæbrig Inflation</h2>
+                <span class="section-badge">NÆSTE TEST: US PPI 15. DEC.</span>
+            </div>
+            <p class="quant-sub">Krisen i USA bevæger sig nu ud af børsgraferne og ind i realøkonomien. Mens kerneinflationen tvinger centralbanken op i rente, sætter finansieringsmangel det første store AI-datacenter i stå.</p>
+
+            <div class="live-log-grid">
+                <div class="log-box">
+                    <h3>A. Inflationsfælden &amp; Tirsdagens Producentpriser</h3>
+                    <p>
+                        Den samlede amerikanske inflation faldt til 3,7&nbsp;% i november, men faldet skyldes alene billigere benzin og energi. Under overfladen steg kerneinflationen til 2,9&nbsp;% – trukket op af højere huslejer og fødevarepriser. I dag stiger over 62&nbsp;% af varerne i forbrugerkurven med mere end 2&nbsp;% om året.
+                    </p>
+                    <p>
+                        Derfor bliver tirsdagens producentpriser (15. december kl. 14.30) afgørende. Efter et kraftigt hop i oktober på 6,5&nbsp;% skal tallene vise, om stigende told- og produktionsomkostninger stadig presses videre mod forbrugerne i 2027. Samtidig påpeger Andreas Steno Larsen, at faldet i benzinpriserne først slår igennem på fødevarerne fra februar og vil trække inflationen ned frem mod maj – men risikoen er, at Federal Reserve i mellemtiden strammer så hårdt, at aktie- og kreditmarkedet knækker først.
+                    </p>
+                </div>
+
+                <div class="log-box">
+                    <h3>B. Fysisk Byggestop i AI &amp; Bankernes Kreditbremse</h3>
+                    <p>
+                        Den Nvidia-støttede datacenterudvikler Nscale har nu sat byggeriet af sit gigantiske 8-gigawatt datacenter for Anthropic i West Virginia på pause. Selskabet mangler finansiering efter et underskud på 1,7 mia. dollar i årets første ni måneder. Det er det første fysiske bevis på, at kreditkæden i AI-byggeriet er knækket.
+                    </p>
+                    <p>
+                        Konsekvensen ramte straks den tunge industri og de asiatiske leverandører: Caterpillar faldt knap 8&nbsp;%, mens børserne i Taiwan og Sydkorea dykkede over 5&nbsp;%. Samtidig ligger det amerikanske bankindeks (KBW) nu over 20&nbsp;% under toppen fra august, og den 10-årige statsrente sidder fast omkring 4,93&nbsp;% på grund af en høj <strong>Term Premium</strong> – et tydeligt tegn på, at statsobligationer ikke længere beskytter porteføljer under aktiefald.
+                    </p>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Overvågningsparameter</th>
+                            <th>Aktuel Status (12. dec. 2026)</th>
+                            <th>Næste Katalysator &amp; Risikovurdering</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Fed Funds &amp; 2027-bane</strong></td>
+                            <td class="txt-red"><strong>4,00–4,25&nbsp;%</strong> (Dot plot: 4,625–4,875&nbsp;%)</td>
+                            <td>76–80&nbsp;% sandsynlighed for nyt rentehop i januar; høj risiko for kontraoverstyring</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Amerikansk Inflation</strong></td>
+                            <td class="txt-red">CPI 3,7&nbsp;% • Kerne-CPI 2,9&nbsp;% (Shelter +0,4&nbsp;%)</td>
+                            <td><strong>Tirsdag 15. dec. kl. 14.30:</strong> US PPI (nov.). Energifald rammer først fødevarer fra feb. 2027</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Term Premium &amp; 10Y</strong></td>
+                            <td class="txt-red">10Y låst i 4,92–4,93&nbsp;% • Term Premium 0,67–0,94&nbsp;%</td>
+                            <td>Høj <strong>Term Premium</strong> fjerner statsobligationers støddæmpende rolle ved aktiefald</td>
+                        </tr>
+                        <tr>
+                            <td><strong>AI-Kredit &amp; Fysisk CapEx</strong></td>
+                            <td class="txt-red">Nscale pauser 8 GW West Virginia; CAT &minus;7,8&nbsp;%</td>
+                            <td>Fysisk anlægsstop i datacentre smitter direkte til tung industri samt Taiwan (&minus;5,3&nbsp;%) og Korea (&minus;5,4&nbsp;%)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Banksektor &amp; Likviditet</strong></td>
+                            <td class="txt-red">KBW Bank Index &minus;20&nbsp;% • Bitcoin under $50.000</td>
+                            <td>Strammere kreditvilkår fra storbankerne presser gearede selskaber hen over årsskiftet</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Europa / Danmark</strong></td>
+                            <td class="txt-green">Eurozone kerneinflation 2,4&nbsp;% • ECB afventer</td>
+                            <td>Lavere gældsfølsomhed i europæisk industri, men sårbarhed over for global eksportafmatning</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="source-footer">
+                <strong>Kilder (Uge 50):</strong> 
+                <a href="https://www.bls.gov/news.release/pdf/cpi.pdf" target="_blank" rel="noopener noreferrer">US Bureau of Labor Statistics (CPI Nov. 2026)</a> &bull; 
+                <a href="https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing" target="_blank" rel="noopener noreferrer">The Guardian (Nscale West Virginia Stop)</a> &bull; 
+                <a href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html" target="_blank" rel="noopener noreferrer">CME FedWatch</a> &bull; 
+                <a href="https://www.apollo.com/wealth/insights-news/insights/daily-spark" target="_blank" rel="noopener noreferrer">Apollo / Torsten Slok (11. dec. 2026)</a> &bull; Andreas Steno Larsen (10. dec. 2026).
+            </div>
+        </section>
+
+        <!-- SEKTION 1: TORSTEN SLOK (APOLLO) -->
+        <section class="quant-card accent-amber">
+            <div class="section-head">
+                <h2>1. Apollo / Torsten Slok: Kreditmarkedet Signaliserer Opbremsning i AI</h2>
+                <span class="section-badge">THE DAILY SPARK (11. DEC. 2026)</span>
+            </div>
+            <p class="quant-sub">Nye analyser fra Apollo i uge 50 dokumenterer, hvorfor yderligere rentehop fra Fed rammer skævt, og hvor voldsomt et stop i den cirkulære AI-finansiering vil bremse væksten.</p>
+
+            <div class="apollo-grid">
+                <div class="apollo-box">
+                    <span class="apollo-date">DEC. 2026 &bull; CIRKULÆR FINANSIERING</span>
+                    <h3>Nvidias forpligtelser svarer til 2&nbsp;% af USA's BNP</h3>
+                    <div class="bar-row">
+                        <div class="bar-meta"><span>Nvidias forpligtelser i økosystemet</span><span class="val txt-red">$668–700 mia.</span></div>
+                        <div class="bar-track"><div class="bar-fill bar-red" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-meta"><span>Effekt hvis cirkulær finansiering stopper</span><span class="val txt-amber">= +50 bps Fed-hop</span></div>
+                        <div class="bar-track"><div class="bar-fill bar-amber" style="width: 65%;"></div></div>
+                    </div>
+                    <p class="apollo-note">Hvis Nvidias forpligtelser på 668 mia. dollar bremser op i 2027, virker det i sig selv som en ekstra renteforhøjelse på 0,5 procentpoint.</p>
+                </div>
+
+                <div class="apollo-box">
+                    <span class="apollo-date">11. DEC. 2026 &bull; KREDITSPÆND &amp; LIKVIDITET</span>
+                    <h3>Datacenter-spænd stiger &amp; skjult illikviditet i IG</h3>
+                    <div class="bar-row">
+                        <div class="bar-meta"><span>US IG-obligationer uden $5M+ daglig handel</span><span class="val txt-red">99&nbsp;% af markedet</span></div>
+                        <div class="bar-track"><div class="bar-fill bar-red" style="width: 99%;"></div></div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-meta"><span>AI-andel af USA's realvækst (seneste 3 kvt.)</span><span class="val txt-amber">65&nbsp;% af BNP-vækst</span></div>
+                        <div class="bar-track"><div class="bar-fill bar-amber" style="width: 65%;"></div></div>
+                    </div>
+                    <p class="apollo-note">TRACE-data viser, at likviditeten i erhvervsobligationer er langt tyndere end antaget, netop som datacenter-spændene udvider sig.</p>
+                </div>
+
+                <div class="apollo-box">
+                    <span class="apollo-date">DEC. 2026 &bull; FED KÆMPER DEN FORKERTE KAMP</span>
+                    <h3>Boligmarkedet i 16-års bund &amp; udbudsdrevet inflation</h3>
+                    <div class="bar-row">
+                        <div class="bar-meta"><span>Salg af eksisterende boliger i USA</span><span class="val txt-red">16-års lavpunkt</span></div>
+                        <div class="bar-track"><div class="bar-fill bar-red" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-meta"><span>Byggeri ekskl. bolig/datacentre/energi</span><span class="val txt-amber">&minus;3,7&nbsp;% (12 mdr.)</span></div>
+                        <div class="bar-track"><div class="bar-fill bar-amber" style="width: 55%;"></div></div>
+                    </div>
+                    <p class="apollo-note">St. Louis Feds modeller viser, at inflationen næsten udelukkende drives af udbudschok (told og energi), som højere renter ikke kan fjerne.</p>
+                </div>
+
+                <div class="apollo-box">
+                    <span class="apollo-date">NOV./DEC. 2026 &bull; AKTIVKLASSE-INVERSION</span>
+                    <h3>Kredit betaler stadig mere end aktier</h3>
+                    <div class="bar-row">
+                        <div class="bar-meta"><span>US Investment Grade (All-in Yield)</span><span class="val txt-green">~6,0&nbsp;%</span></div>
+                        <div class="bar-track"><div class="bar-fill bar-green" style="width: 92%;"></div></div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-meta"><span>S&amp;P 500 (Forward Earnings Yield)</span><span class="val txt-red">~4,5&nbsp;%</span></div>
+                        <div class="bar-track"><div class="bar-fill bar-red" style="width: 69%;"></div></div>
+                    </div>
+                    <p class="apollo-note">Sidste gang sikre erhvervsobligationer betalte så meget mere end aktier, var ved it-boblens brist i starten af 2000'erne.</p>
+                </div>
+            </div>
+
+            <div class="source-footer">
+                <strong>Kilde:</strong> Torsten Slok &amp; Huw van Steenis, Apollo Global Management – <a href="https://www.apollo.com/wealth/insights-news/insights/daily-spark" target="_blank" rel="noopener noreferrer">The Daily Spark (11. december 2026)</a> &bull; <a href="https://www.apollo.com/insights-news/insights/2026/12/2027-outlook-from-apollo-chief-economist" target="_blank" rel="noopener noreferrer">2027 Macro Outlook (7. dec. 2026)</a>.
+            </div>
+        </section>
+
+        <!-- SEKTION 2: S&P 500 NORMALISERINGSMATEMATIK -->
+        <section class="quant-card accent-red">
+            <div class="section-head">
+                <h2>2. S&amp;P 500 Værdiansættelse: Hvor Langt Er Der til "Normalt"? (&minus;54&nbsp;%)</h2>
+                <span class="section-badge">SHILLER / FRED / PAICE</span>
+            </div>
+            <p class="quant-sub">Amerikanske aktier er dyre på to akser samtidigt: både på selve P/E-multiplen og på virksomhedernes usædvanligt høje andel af det samlede BNP.</p>
+
+            <div class="formula-bar">
+                P/E<sub>norm</sub> = (P / E<sub>12m</sub>) &times; ( Indtjening/NGDP<sub>aktuel</sub> / Indtjening/NGDP<sub>gns.</sub> ) = 23,4 &times; 1,70 = <strong>39,8</strong>
+                <div class="formula-note">
+                    <strong>Normaliseringsregnestykke (1947–2026 gennemsnit):</strong>
+                    Kun P/E &rarr; gns. (18,4): <strong>&minus;21&nbsp;%</strong> &nbsp;|&nbsp;
+                    Kun Indtjening/NGDP &rarr; gns. (100): <strong>&minus;41&nbsp;%</strong> &nbsp;|&nbsp;
+                    Begge led normaliseret: <strong>&minus;54&nbsp;%</strong> (til ca. indeks 3.202).
+                </div>
+            </div>
+
+            <div class="chart-grid-2">
+                <div class="chart-panel">
+                    <h3>A. Afvigelse fra Historisk Gennemsnit (Sort streg = normal)</h3>
+                    <div class="bar-row">
+                        <div class="bar-meta">
+                            <span>S&amp;P 500 Trailing P/E (12 mdr.)</span>
+                            <span class="val txt-red">23,4x <span class="hint">(gns. 18,4x)</span></span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-steel" style="width: 58.5%;"></div>
+                            <div class="ref-line" style="left: 46%;"></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-meta">
+                            <span>Indtjening / Nominelt BNP (NGDP)</span>
+                            <span class="val txt-amber">170 <span class="hint">(gns. 100)</span></span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-amber" style="width: 85%;"></div>
+                            <div class="ref-line" style="left: 50%;"></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-meta">
+                            <span>Normaliseret P/E (ved normal indtjening)</span>
+                            <span class="val txt-red">39,8x <span class="hint">(gns. 17,2x)</span></span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-red" style="width: 99%;"></div>
+                            <div class="ref-line" style="left: 43%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-panel">
+                    <h3>B. Transatlantisk Skævhed: USA vs. Europa (STOXX 600)</h3>
+                    <div class="table-wrap" style="margin: 0;">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Marked</th>
+                                    <th class="num">P/E</th>
+                                    <th class="num">E/P</th>
+                                    <th class="num">10Y Rente</th>
+                                    <th class="num">ERP</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>USA (Normaliseret)</strong></td>
+                                    <td class="num txt-red">39,8x</td>
+                                    <td class="num">2,51&nbsp;%</td>
+                                    <td class="num">4,93&nbsp;%</td>
+                                    <td class="num txt-red">&minus;2,42&nbsp;%</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>USA (Trailing 12m)</strong></td>
+                                    <td class="num txt-red">23,4x</td>
+                                    <td class="num">4,27&nbsp;%</td>
+                                    <td class="num">4,93&nbsp;%</td>
+                                    <td class="num txt-red">&minus;0,66&nbsp;%</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Europa (STOXX 600)</strong></td>
+                                    <td class="num txt-green">14,5x</td>
+                                    <td class="num">6,90&nbsp;%</td>
+                                    <td class="num">2,65&nbsp;%*</td>
+                                    <td class="num txt-green">+4,25&nbsp;%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p style="font-size: 0.78rem; color: #475569; margin: 12px 0 0 0;">
+                        <em>*Tysk 10Y Bund som anker.</em> I USA er risikopræmien for aktier negativ; i Europa kompenseres investorer med +4,25&nbsp;%.
+                    </p>
+                </div>
+            </div>
+
+            <div class="source-footer">
+                <strong>Kilder:</strong> 
+                <a href="http://www.econ.yale.edu/~shiller/data.htm" target="_blank" rel="noopener noreferrer">Robert J. Shiller (Yale Data)</a> &bull; 
+                <a href="https://fred.stlouisfed.org/series/GDP" target="_blank" rel="noopener noreferrer">FRED Nominal GDP</a> &bull; 
+                <a href="https://qontigo.com/index/sxxp/" target="_blank" rel="noopener noreferrer">STOXX Europe 600</a> &bull; 
+                Model: Lars Christensen / <a href="https://paice.io" target="_blank" rel="noopener noreferrer">PAICE</a>.
+            </div>
+        </section>
+
+        <!-- SEKTION 3: SUVERÆN WAM-MATEMATIK & TERM PREMIUM -->
+        <section class="quant-card accent-dark">
+            <div class="section-head">
+                <h2>3. Suveræn Gældsmatematik: 5-Års WAM-Rollover &amp; Term Premium</h2>
+                <span class="section-badge">STATSGÆLD &amp; KREDIT</span>
+            </div>
+            <p class="quant-sub">Hver renteforhøjelse fra Fed gør rulningen af USA's kortfristede gæld dyrere, netop som skatteindtægterne fra aktiegevinster og beskæftigelse falder.</p>
+
+            <div class="formula-bar">
+                (1) i<sub>t+1</sub><sup>w</sup> = [ (1 &minus; &alpha;)D<sub>t</sub>&middot;i<sub>t</sub><sup>w</sup> + (&alpha;D<sub>t</sub> + PD<sub>t</sub> + IE<sub>t</sub>)&middot;i<sub>t</sub><sup>m</sup> ] / D<sub>t+1</sub>
+                &nbsp;&nbsp;|&nbsp;&nbsp;
+                (2) &Delta;b<sub>t</sub> = (r<sub>t</sub><sup>w</sup> &minus; g<sub>t</sub>)b<sub>t</sub> + pd<sub>t</sub>
+                &nbsp;&nbsp;|&nbsp;&nbsp;
+                (3) D<sub>t</sub> / P<sub>t</sub> = &sum; E<sub>t</sub>[s<sub>t+j</sub>] / (1 + r)<sup>j</sup>
+                <div class="formula-note">
+                    <strong>Mekanikken:</strong> USA's omsættelige statsgæld har en gennemsnitlig løbetid (WAM) på 5,9 år. Det betyder, at ca. 33&nbsp;% af gælden ($10,7T) skal fornyes inden for 12 måneder – fra pandemiens ~1&nbsp;% til dagens knap 5&nbsp;%. Det holder <strong>Term Premium</strong> (0,67–0,94&nbsp;%) forhøjet og forhindrer lange obligationer i at fungere som sikker havn.
+                </div>
+            </div>
+
+            <div class="source-footer">
+                <strong>Kilder:</strong> 
+                <a href="https://fred.stlouisfed.org/series/THREEFYTP10" target="_blank" rel="noopener noreferrer">FRED 10Y Term Premium (Kim-Wright)</a> &bull; 
+                <a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2" target="_blank" rel="noopener noreferrer">ICE BofA US High Yield OAS (FRED)</a> &bull; 
+                <a href="https://fiscaldata.treasury.gov/" target="_blank" rel="noopener noreferrer">US Treasury Fiscal Data</a> &bull; 
+                <a href="https://www.nationalbanken.dk/da/viden-og-nyheder/faste-publikationer-overblik/fast-finansiel-stabilitet" target="_blank" rel="noopener noreferrer">Danmarks Nationalbank: Finansiel stabilitet (1. dec. 2026)</a>.
+            </div>
+        </section>
+
+        <!-- NYT SEPARAT AFSNIT: GRUNDLÆGGENDE ØKONOMISK TEORI & TRIGGER-TJEKLISTE -->
+        <section id="teori" class="quant-card accent-blue">
+            <div class="section-head">
+                <h2>4. Teoretisk Rammeværk: Hvorfor Markedet Overser Det Systemiske Brud</h2>
+                <span class="section-badge blue">ØKONOMISK TEORI &amp; SPILTEORI</span>
+            </div>
+            <p class="quant-sub">
+                Klassiske boblemodeller antager ofte, at et krak udløses af en pludselig, uventet nyhed. Når man kobler økonomisk forsinkelsesteori med kapitalcyklus og statsfinanser, bliver det i stedet tydeligt, hvorfor rationelle aktører bliver fanget i fælden, selv når samtlige advarselslamper blinker.
+            </p>
+
+            <div class="theory-prose-block">
+                <span class="theory-tag">1. Spilteori &amp; Pengepolitisk Forsinkelse (Abreu &amp; Brunnermeier + Friedman)</span>
+                <h3>Forsinkelseseffekten som den blinde vinkel i finansmarkederne</h3>
+                <p>
+                    I Abreu og Brunnermeiers spilteoretiske model bliver rationelle investorer siddende i en overprissat boble, fordi de regner med at kunne nå ud gennem døren, når et fælles eksternt signal udløser salgsbølgen. Kobler man denne adfærd med Milton Friedmans teori om pengepolitikkens lange og variable forsinkelser, bryder det spilteoretiske regnestykke sammen i praksis. Renteforhøjelser og strammere kreditvilkår arbejder sig først igennem realøkonomien med 12 til 18 måneders forsinkelse – og på gældssiden helt op til 5–6 år i takt med, at fastforrentede lån udløber.
+                </p>
+                <p>
+                    Markedet forveksler denne statistiske forsinkelse med fundamental modstandskraft. Det nærer ekstrapolationsbiasen og presser aktierisikopræmien mod nul. Når de reale skadevirkninger endelig slår igennem i statistikkerne – som faldende jobskabelse og fysiske byggestop på datacentre – er den bagvedliggende kredit- og investeringscyklus allerede knækket. På det tidspunkt findes der intet ordnet exitvindue, fordi alle aktører forsøger at afvikle deres positioner samtidig i et likviditetsdrænet marked.
+                </p>
+            </div>
+
+            <div class="theory-prose-block">
+                <span class="theory-tag">2. Kapitalcyklus &amp; Tidskonsistens (Hayek + Solow)</span>
+                <h3>Skævvridningen mellem 10 års produktivitet og 3 års afskrivning</h3>
+                <p>
+                    Den strukturelle sårbarhed forstærkes af to modsatgående tidshorisonter i investeringskæden, som kan forklares gennem Friedrich Hayeks kapital- og overinvesteringsteori samt Robert Solows produktivitetsparadoks. På indtægtssiden tager det historisk et årti eller mere, før en ny basisteknologi omstrukturerer arbejdsgange bredt nok til at løfte nationalregnskabets produktivitet og retfærdiggøre ekstreme værdiansættelser.
+                </p>
+                <p>
+                    På omkostnings- og finansieringssiden har AI-infrastrukturen derimod en ekstremt kort fysisk levetid, hvor avancerede mikrochips afskrives økonomisk på omkring tre år, mens gæld og leasingforpligtelser løber videre. Når insidere udnytter boblevinduet til at rejse kapital via nye børsnoteringer og hundredvis af milliarder i obligationsudstedelser trods negativt frit cash flow, binder de kapital i anlæg, der risikerer at være teknologisk forældede, længe før de har tjent sig selv hjem.
+                </p>
+            </div>
+
+            <div class="theory-prose-block">
+                <span class="theory-tag">3. Statsfinanser, Profitter &amp; Bakspejlsstyring (Minsky + Kalecki)</span>
+                <h3>Hvorfor koblingen til statsgælden gør 2026/2027 systemisk</h3>
+                <p>
+                    Det, der løfter den nuværende situation fra en traditionel sektorkorrektion til en systemisk krise, er sammenvævningen af Hyman Minskys Ponzi-finansiering og de amerikanske statsfinanser. Under dotcom-boblen i år 2000 foregik spekulationen primært via egenkapital i en tid med amerikansk budgetoverskud, så staten kunne agere støddæmper. I dag udgør den amerikanske statsgæld omkring 124,4 procent af BNP med et årligt underskud på over syv procent, samtidig med at de fem største amerikanske teknologikoncerner alene har udstedt obligationer for omkring 300 milliarder dollar i 2026. Som Michał Kaleckis profitligning viser, har de massive offentlige underskud kunstigt holdt virksomhedernes samlede indtjening oppe og dermed maskeret, hvor strakte værdiansættelserne reelt er.
+                </p>
+                <p>
+                    Samtidig har det amerikanske finansministerium koncentreret en stor del af statsgælden i ultrakorte statsgældsbeviser (T-bills), hvor renteforhøjelser slår igennem uden forsinkelse, mens officielle inflationsmålinger reagerer med et langt efterslæb på husleje- og omkostningsstigninger. Det fanger centralbanken i en klassisk styringsmæssig <strong>kontraoverstyring</strong>: Federal Reserve strammer fortsat renteskruen på baggrund af bagudskuende prisdata på det nøjagtige tidspunkt, hvor tidligere stramninger begynder at kvæle bankernes kreditgivning og erhvervslivets investeringer.
+                </p>
+            </div>
+
+            <h3 style="font-size: 1.05rem; color: var(--dark); margin: 22px 0 10px 0;">Analytisk Tjekliste: Hvad er den egentlige systemiske udløser (Trigger)?</h3>
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Led i Kriseforløbet</th>
+                            <th>Teoretisk Mekanisme</th>
+                            <th>Konkret Indikator (2026/2027)</th>
+                            <th>Rolle i Bruddet</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Trin 1: Koordinationsbruddet</strong><br>(Den synlige udløser)</td>
+                            <td>Abreu &amp; Brunnermeier + Minsky</td>
+                            <td>Kreditstop i <em>private credit</em>, fysisk byggestop i datacentre (Nscale) og brede tech-OAS-spænd</td>
+                            <td class="txt-red"><strong>Første udløser:</strong> Bryder illusionen om evig vækst og udløser synkront tvangssalg (de-grossing)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Trin 2: Kapital- og Indtjeningsklemmen</strong></td>
+                            <td>Hayek + Solow + Kalecki</td>
+                            <td>3-årig chipafskrivning møder negativt cash flow og svigtende skatte-/forbrugervækst</td>
+                            <td>Fjerner indtjeningsgrundlaget bag P/E-multiplen og rammer tung industri</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Trin 3: Den Systemiske Forstærker</strong><br>(Støddæmperen forsvinder)</td>
+                            <td>Friedman + Sargent-Wallace (FTPL)</td>
+                            <td>Tillidspres i T-bill-rulningen ($10,7T) og høj <strong>Term Premium</strong> trods aktiefald</td>
+                            <td class="txt-red"><strong>Systemisk lås:</strong> Forhindrer statsobligationer og centralbank i at redde markedet</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="trigger-verdict">
+                <strong>Vurdering af den egentlige udløser (Abreu &amp; Brunnermeier):</strong> 
+                De to risici fungerer i et tæt samspil, men med hver sin rolle. <strong>Kreditnedbruddet i private credit og datacenterfinansieringen</strong> er den synlige, første udløser (<em>synchronization trigger</em>), der får investorerne til at løbe mod udgangen samtidigt – præcis som Nscales byggestop illustrerer. <strong>Tillidspresset i rulningen af den amerikanske statsgæld (Term Premium)</strong> er derimod den underliggende, systemiske forstærker, der forhindrer staten og centralbanken i at fungere som støddæmper, når flugten først er i gang.
+            </div>
+
+            <div class="source-footer">
+                <strong>Teoretiske referencer:</strong> 
+                Abreu &amp; Brunnermeier (2003, <em>Econometrica</em>) &bull; 
+                Milton Friedman (1961, <em>The Lag in Effect of Monetary Policy</em>) &bull; 
+                F.A. Hayek (1931, <em>Prices and Production</em>) &bull; 
+                Robert Solow (1987) &bull; 
+                Hyman Minsky (1986, <em>Stabilizing an Unstable Economy</em>) &bull; 
+                Michał Kalecki (1933/1971, <em>Profit Equation</em>) &bull; 
+                Sargent &amp; Wallace (1981).
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Lasse Holt. Kvantitativ Makroøkonomisk Radar &amp; Teoretisk Rammeværk.
+    </footer>
+
+    <!-- GOOGLE TRANSLATE WIDGET SCRIPT -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({pageLanguage: 'da', includedLanguages: 'en,de,fr,es', layout: google.translate.TranslateElement.InlineLayout.SIMPLE}, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>
