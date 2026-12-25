@@ -88,3 +88,60 @@ Lasse Holts makroøkonomiske analyseplatform dokumenterer overgangen i Q4 2026 �
 ## 4. Politik & Udvalg (Region Østdanmark – Liberal Alliance)
 - **De Videnskabsetiske Komiteer for Region Østdanmark (Komité 1, 2027–2029):** Udpeget som lægperson på det konstituerende møde 17. nov. 2026. Mærkesager: Individets selvbestemmelse og informeret samtykke, hurtig/ubureaukratisk sagsbehandling til gavn for forskningsfriheden samt åbenhed over for privat forskning, biotek og AI-diagnostik.
 - **Regionsrådet (Liberal Alliance):** Kamp for frie praktiserende læger (mod regional planøkonomi), opbakning til Lundbeckfondens milliarddonation til psykiatrisk forskning på Bispebjerg Hospital samt stram anlægsstyring (case: Nyt Hospital Nordsjælland fra 5,3 mia. kr. i 2013 til 11,3 mia. kr. i juni 2026, +113 % og 7 års forsinkelse).
+
+
+# Lasse Holt (lasseholt.dk)
+
+> Officiel vidensbase, kvantitativ makroøkonomisk overvågningsplatform, akademisk portefølje (Copenhagen Business School) og regionalpolitisk arkiv for Lasse Holt – Erhvervsjurist (cand.merc.jur.), Ekstern Lektor ved CBS LAW, forfatter, medlem af det forberedende regionsråd for Region Østdanmark (Liberal Alliance) samt udpeget medlem af De Videnskabsetiske Komiteer for Region Østdanmark (Komité 1).
+> Sidst opdateret: Fredag den 25. december 2026 (Uge 52).
+
+---
+
+## 1. Kerneidentitet & Sidestruktur
+- **Forside:** https://lasseholt.dk/index.html
+- **Makroøkonomi (Live Radar, Prognoselog, S&P 500-Skyder & 5-Årig Rentegraf):** https://lasseholt.dk/makro.html
+- **Økonomisk Blog:** https://lasseholt.dk/arkiv.html
+- **Copenhagen Business School (Bog & Afhandlinger):** https://lasseholt.dk/forskning.html
+- **Politik (Region Østdanmark & Komité 1):** https://lasseholt.dk/politik.html
+- **Kontakt:** https://lasseholt.dk/kontakt.html | +45 22 33 21 11 | lasseholt@gmail.com
+
+---
+
+## 2. Makroøkonomisk Status (Uge 52 – 25. december 2026)
+
+### A. Japan som Systemisk Brudpunkt (Sargent–Wallace i Realtid)
+- **FY2027 Rekordbudget:** Premierminister Sanae Takaichis budgetforslag på 151,7 bio. yen (~$937 mia.) løfter loftet for ny obligationsudstedelse med ~10 bio. yen til ~40 bio. yen (skatteskøn: 99,8 bio. yen).
+- **Gældsbetjening:** Udgifterne til at servicere statsgælden sætter rekord på 34,7 bio. yen — næsten ni tiendedele af hele nyudstedelsen.
+- **Markedspres:** JGB 10Y i 2,72–2,73 % efter BoJ-rentehop til 1,50 % (højeste i 31 år), mens USD/JPY ligger i 161,86 (knækpunkt 162). Tvungen hjemtagning af japansk kapital og salg af US Treasuries forstærker likviditetsdrænet i USA.
+
+### B. USA-Makro, Term Premium & Lange Renter
+- **Inflation & Vækst (23. dec.):** Nov. PCE 3,8 % YoY; Kerne-PCE 3,4 % YoY (3-års top, højeste siden nov. 2023); Q3 BNP bekræftet på +4,3 %; ugentlige ledige 181.000. CME FedWatch indpriser 85 % sandsynlighed for nyt Fed-hop i januar 2027.
+- **US 10Y over 5 %:** US 10Y brød over 5 %-muren til 5,03 % (30Y 5,44 %, 2Y 4,859 %, 3M T-bill 4,34 %). 10Y TIPS realrente nåede 2,86 % (over 99 % af handelsdage siden 2003). US 30Y boligrente: 7,21 % (Freddie Mac, 24. dec.).
+- **Term Premium (Permanent overvågning):** NY Fed ACM 10Y Term Premium steg +12 bp til 0,66 % (22. dec.); Feds THREEFYTP10 zero-coupon ligger på 0,88 % (18. dec.).
+- **Europa & Danmark:** DE 10Y Bund 3,26 % (~60 % odds for ECB-hop i marts 2027); FR 10Y OAT 4,70 % (OAT–Bund-spænd 1,44 pp); DK 10Y 3,05 % (spænd til US 10Y ~198 bp). EUR/USD ~1,0710; USD/DKK 6,98 kr.
+
+### C. Chipkrig (S. 6088), AI-Kredit, Energi & Aktier
+- **Export Controls Modernization Act (S. 6088):** Vedtaget 331–0 i Repræsentanternes Hus; Trump har bekræftet signatur. MATCH Act giver EU og ASML 150 dage til at ensrette eksportkontrollen på DUV-udstyr mod Kina. Handelsvåbenhvile mellem USA og Kina forlænget til juli 2027, men eksportkontrol er undtaget; Kina truer med modtræk på sjældne jordarter.
+- **AI-Kredit:** Ubekræftet $250 mia. SpaceX/Nvidia-rygte; officielle papirer viser $51,3 mia. Apollo-leasingaftale til 8,28 % rente, og SpaceX/Tesla-fusion er droppet. Anthropic lukkede i $157,05 forud for frigivelse af 303 mio. aktier den 5. januar 2027.
+- **Aktier, Energi & Krypto:** Tynd julehandel (10,42 mia. aktier mod snit 18,6 mia.) løftede S&P 500 til 7.430,93 (+1,78 %/uge), OMX C25 til 2.001,03 og STOXX 600 til 657,07. Tre tankskibsangreb ved Hormuzstrædet (trafik ~11 %) holder Brent i $90,80 (+50,7 % YoY). Guld $3.636/oz (-18,8 % YoY); Bitcoin $49.363 (-45 % YoY).
+
+### D. Prognoselog & 2027-Scenarievægtning (makro.html#prognoselog)
+- **Hovedscenarie (55 %):** Kredit- & renteklemme (US 10Y over 5 %, japansk Treasury-salg, AI-/erhvervskredit møder lukkede døre i Q1 2027).
+- **Mellemscenarie (30 %):** Stagflationær sideværts udvikling med sektorrotation ud af US tech over i energi og value.
+- **Modscenarie (15 %):** Blød landing via hurtigt fald i olie- og serviceinflation.
+- **Næste katalysatorer:** 5. jan. 2027 (Anthropic lock-up, 303 mio. aktier), 8. jan. 2027 (Dec. NFP jobrapport), 28. jan. 2027 (Dec. PCE & Q4 BNP).
+
+---
+
+## 3. 5-Årig Udvikling i Nominelle Renter (2021–2026)
+- **US 10Y Statsrente:** 1,50 % (2021) -> 3,80 % (2022) -> 4,00 % (2023) -> 4,40 % (2024) -> 4,30 % (2025) -> 5,03 % (Dec. 2026).
+- **Fed Funds (øvre bånd):** 0,25 % (2021) -> 4,50 % (2022) -> 5,50 % (2023) -> 4,50 % (2024) -> 3,75 % (2025) -> 4,25 % (Dec. 2026).
+- **DK 10Y Statsrente:** 0,10 % (2021) -> 2,60 % (2022) -> 2,30 % (2023) -> 2,20 % (2024) -> 2,50 % (2025) -> 3,05 % (Dec. 2026).
+- **ECB Indlånsrente:** -0,50 % (2021) -> 2,00 % (2022) -> 4,00 % (2023) -> 3,00 % (2024) -> 2,25 % (2025) -> 2,75 % (Dec. 2026).
+
+---
+
+## 4. Teoretisk Rammeværk (makro.html#teori)
+- **Abreu & Brunnermeier + Milton Friedman:** Rationelle investorer forveksler pengepolitikkens lange og variable forsinkelse (12–18 mdr. i realøkonomien; 5–6 år via WAM på gældssiden) med fundamental modstandskraft.
+- **Hayek + Solow:** Skævvridning mellem ~10 års produktivitetshorisont på indtægtssiden og ~3 års fysisk afskrivning på AI-chips på omkostningssiden.
+- **Minsky + Kalecki + Sargent–Wallace:** Offentlige underskud maskerer profitter, mens stigende realrenter (2,86 %) og Term Premium (0,66 %) fjerner statsobligationers støddæmpende rolle. Kreditnedbrud i private credit/datacentre er den første udløser; tillidspresset i USA's og Japans statsgældsrulning er den systemiske forstærker.
