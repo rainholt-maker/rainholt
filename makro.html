@@ -3,8 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Makroøkonomi: Live Krak-Radar, Prognoselog & Normalisering – Lasse Holt</title>
-    <meta name="description" content="Kvantitativ makroøkonomisk radar pr. 25. december 2026 (Uge 52): US 10Y over 5 %, Japans 151,7 bio. yen budget, Kerne-PCE 3,4 %, Prognoselog og interaktiv S&P 500-normaliseringsskyder.">
+    <title>Makroøkonomi: Live Krak-Radar, Prognoselog &amp; 2027-Fremskrivning – Lasse Holt</title>
+    <meta name="description" content="Kvantitativ makroøkonomisk radar pr. 1. januar 2027 (Uge 53): US 10Y i 5,21 % (værste nytårsaften siden 1962), ACM Term Premium 0,71 %, USD/JPY 162,94, 15 % kobbertold, Steve Eisman AI-analyse og fremskrivning for januar 2027.">
+    <link rel="canonical" href="https://lasseholt.dk/makro.html">
+
+    <!-- GEO / SCHEMA.ORG STRUKTUREREDE DATA -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Report",
+      "name": "Makroøkonomi: Kvantitativ Radar, Term Premium & 2027-Fremskrivning",
+      "url": "https://lasseholt.dk/makro.html",
+      "datePublished": "2026-09-01",
+      "dateModified": "2027-01-01",
+      "inLanguage": "da",
+      "description": "Løbende kvantitativ overvågning af amerikanske og europæiske statsrenter, Term Premium (ACM/Kim-Wright), japansk gældsdynamik (USD/JPY og JGB), AI-kreditkoncentration og S&P 500-normalisering.",
+      "author": {
+        "@type": "Person",
+        "name": "Lasse Holt",
+        "url": "https://lasseholt.dk/index.html",
+        "jobTitle": "Ekstern Lektor (CBS) & Erhvervsjurist",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Copenhagen Business School"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/lasseholt/"
+        ]
+      },
+      "about": [
+        "US 10Y Treasury Yield",
+        "Term Premium",
+        "Weighted Average Maturity",
+        "AI Credit Risk",
+        "Japanese Government Bonds",
+        "S&P 500 Valuation"
+      ]
+    }
+    </script>
+
     <style>
         :root {
             --primary: #1e3a8a;
@@ -42,6 +79,10 @@
         nav { display: flex; gap: 20px; padding-top: 14px; flex-wrap: wrap; align-items: center; }
         nav a { text-decoration: none; color: var(--primary); font-weight: 600; font-size: 0.95rem; }
         nav a:hover { text-decoration: underline; }
+
+        /* INTERNE KRYDSLINKS I TEKST */
+        .inline-link { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
+        .inline-link:hover { color: var(--danger); }
 
         /* GOOGLE TRANSLATE */
         .goog-te-banner-frame.skiptranslate { display: none !important; }
@@ -116,7 +157,7 @@
             color: #7f1d1d;
             font-family: monospace;
         }
-        .status-links { display: flex; gap: 16px; flex-wrap: wrap; }
+        .status-links { display: flex; gap: 14px; flex-wrap: wrap; }
         .status-links a { color: #7f1d1d; font-weight: 700; text-decoration: none; }
         .status-links a:hover { text-decoration: underline; }
 
@@ -168,6 +209,33 @@
         .section-badge.blue { background: #eff6ff; color: var(--primary); border-color: #bfdbfe; }
         .quant-sub { font-size: 0.9rem; color: #475569; margin: 0 0 18px 0; }
 
+        /* FREMSKRIVNING & KALENDER-GRID */
+        .forecast-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 16px 0; }
+        @media (max-width: 820px) { .forecast-grid { grid-template-columns: 1fr; } }
+        .forecast-week {
+            background: #fcfcfd;
+            border: 1px solid #e2e8f0;
+            border-top: 3px solid var(--primary);
+            border-radius: 6px;
+            padding: 16px;
+        }
+        .forecast-week.critical { border-top-color: var(--danger); background: #fffafa; }
+        .forecast-date { font-family: monospace; font-size: 0.74rem; font-weight: 800; color: var(--danger); text-transform: uppercase; display: block; margin-bottom: 4px; }
+        .forecast-week h3 { margin: 0 0 8px 0; font-size: 0.98rem; color: var(--dark); }
+        .forecast-week ul { margin: 0; padding-left: 16px; font-size: 0.84rem; color: #334151; }
+        .forecast-week li { margin-bottom: 6px; line-height: 1.48; }
+
+        .checklist-box {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            padding: 16px 18px;
+            margin-top: 16px;
+        }
+        .checklist-box h4 { margin: 0 0 8px 0; font-size: 0.92rem; color: var(--dark); }
+        .checklist-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 0.84rem; color: #334151; }
+        @media (max-width: 680px) { .checklist-grid { grid-template-columns: 1fr; } }
+
         /* PROGNOSELOG & SCENARIEVÆGTNING */
         .scenario-bar {
             display: flex;
@@ -188,35 +256,12 @@
         .scen-card p { margin: 0; font-size: 0.83rem; color: #475569; line-height: 1.5; }
 
         /* INTERAKTIV S&P 500 NORMALISERINGSSKYDER */
-        .slider-panel {
-            background: #f8fafc;
-            border: 1px solid #cbd5e1;
-            border-radius: 8px;
-            padding: 20px 22px;
-        }
+        .slider-panel { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 20px 22px; }
         .slider-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-bottom: 18px; }
         @media (max-width: 720px) { .slider-grid { grid-template-columns: 1fr; } }
-        .slider-group label {
-            display: flex;
-            justify-content: space-between;
-            font-size: 0.88rem;
-            font-weight: 700;
-            color: var(--dark);
-            margin-bottom: 8px;
-        }
-        .slider-group input[type="range"] {
-            width: 100%;
-            accent-color: var(--primary);
-            cursor: pointer;
-        }
-        .slider-hints {
-            display: flex;
-            justify-content: space-between;
-            font-size: 0.74rem;
-            color: #64748b;
-            font-family: monospace;
-            margin-top: 4px;
-        }
+        .slider-group label { display: flex; justify-content: space-between; font-size: 0.88rem; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+        .slider-group input[type="range"] { width: 100%; accent-color: var(--primary); cursor: pointer; }
+        .slider-hints { display: flex; justify-content: space-between; font-size: 0.74rem; color: #64748b; font-family: monospace; margin-top: 4px; }
         .slider-output-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -286,7 +331,7 @@
 
     <header>
         <h1>Makroøkonomi: Kvantitativ Radar</h1>
-        <div class="subtitle">Live Markedsfeed • Prognoselog • S&amp;P 500-Normalisering • Japan &amp; Term Premium</div>
+        <div class="subtitle">Live Markedsfeed • Januar 2027-Fremskrivning • Prognoselog • Term Premium &amp; S&amp;P-Normalisering</div>
         <nav>
             <a href="index.html">&larr; Forside</a>
             <a href="makro.html" style="color: var(--primary); border-bottom: 2px solid var(--primary);">Makroøkonomi</a>
@@ -302,7 +347,7 @@
         <!-- LIVE MARKEDSFEED -->
         <div class="live-ticker-container">
             <div class="live-ticker-header">
-                <span><span class="live-dot"></span>LIVE MARKEDSFEED: INDEKS, VIX, NVIDIA, DOLLAR &amp; GULD</span>
+                <span><span class="live-dot"></span>LIVE MARKEDSFEED: INDEKS, VIX, NVIDIA, USD/JPY &amp; GULD</span>
                 <span>REALTIDSDATA (TRADINGVIEW)</span>
             </div>
             <div class="tradingview-widget-container">
@@ -334,7 +379,7 @@
             <div class="tv-chart-box">
                 <div class="tv-chart-title">
                     <span>VIX – Frygtens Indeks (Live)</span>
-                    <span class="tag">KNÆKPUNKT: &gt; 30 (STORM) / &gt; 45 (ORKAN)</span>
+                    <span class="tag">ÅRSLUK: 16,82 &bull; KNÆKPUNKT: &gt; 30</span>
                 </div>
                 <div class="tv-chart-body">
                     <div class="tradingview-widget-container" style="height:100%;width:100%">
@@ -363,7 +408,7 @@
             <div class="tv-chart-box">
                 <div class="tv-chart-title">
                     <span>US 10-Årig Statsrente (FRED: DGS10)</span>
-                    <span class="tag">BRUDT OVER 5,00 % (5,03 %)</span>
+                    <span class="tag">5,21 % (+15 BP NYTÅRSAFTEN)</span>
                 </div>
                 <div class="tv-chart-body">
                     <div class="tradingview-widget-container" style="height:100%;width:100%">
@@ -391,11 +436,11 @@
         </section>
 
         <div class="status-bar">
-            <span><strong>OPDATERET:</strong> FREDAG 25. DEC. 2026 (UGE 52) &bull; US 10Y: 5,03&nbsp;% &bull; USD/JPY: 161,86</span>
+            <span><strong>OPDATERET:</strong> FREDAG 1. JAN. 2027 (UGE 53) &bull; US 10Y: 5,21&nbsp;% &bull; USD/JPY: 162,94 &bull; 15&nbsp;% KOBBERTOLD I KRAFT</span>
             <div class="status-links">
+                <a href="#fremskrivning">Januar-Fremskrivning &darr;</a>
                 <a href="#prognoselog">Prognoselog &darr;</a>
-                <a href="#skyder">S&amp;P 500-Skyder &darr;</a>
-                <a href="#japan">Japan-Fokus &darr;</a>
+                <a href="#skyder">S&amp;P-Skyder &darr;</a>
                 <a href="#teori">Teori &darr;</a>
             </div>
         </div>
@@ -404,115 +449,266 @@
         <section class="kpi-strip">
             <div class="kpi-box">
                 <span class="kpi-lbl">US 10Y / Term Premium</span>
-                <span class="kpi-val">5,03&nbsp;% / +0,66&nbsp;%</span>
-                <span class="kpi-sub">ACM +12 bp &bull; 10Y TIPS: 2,86&nbsp;%</span>
+                <span class="kpi-val">5,21&nbsp;% / +0,71&nbsp;%</span>
+                <span class="kpi-sub">Værste nytårsaften siden 1962 (+15 bp)</span>
             </div>
             <div class="kpi-box">
-                <span class="kpi-lbl">US Kerne-PCE (Nov)</span>
-                <span class="kpi-val">3,4&nbsp;% YoY</span>
-                <span class="kpi-sub">3-års top &bull; 85&nbsp;% odds for jan.-hop</span>
+                <span class="kpi-lbl">S&amp;P 500 vs. OMX C25</span>
+                <span class="kpi-val">7.266 / 2.027</span>
+                <span class="kpi-sub">2026: C25 +11,1&nbsp;% slog S&amp;P +6,1&nbsp;%</span>
             </div>
             <div class="kpi-box">
-                <span class="kpi-lbl">Japan FY27 Budget</span>
-                <span class="kpi-val">151,7 bio. ¥</span>
-                <span class="kpi-sub">Gældsbetjening 34,7 bio. ¥ &bull; JGB 2,73&nbsp;%</span>
+                <span class="kpi-lbl">Japan: JGB 10Y / Yen</span>
+                <span class="kpi-val">2,79&nbsp;% / 162,94</span>
+                <span class="kpi-sub">Pres mod 165-interventionslinjen</span>
             </div>
             <div class="kpi-box">
-                <span class="kpi-lbl">S&amp;P 500 / OMX C25</span>
-                <span class="kpi-val">7.431 / 2.001</span>
-                <span class="kpi-sub">Tynd julehandel (10,4 mia. aktier)</span>
+                <span class="kpi-lbl">USD/DKK &amp; Brent</span>
+                <span class="kpi-val">7,09 kr. / $90,33</span>
+                <span class="kpi-sub">Brent +65&nbsp;% i EUR (2026) &bull; DXY 107,5</span>
             </div>
             <div class="kpi-box">
-                <span class="kpi-lbl">Brent / US 30Y Bolig</span>
-                <span class="kpi-val">$90,80 / 7,21&nbsp;%</span>
-                <span class="kpi-sub">Hormuz-angreb &bull; Brent +50,7&nbsp;% YoY</span>
+                <span class="kpi-lbl">Anthropic &amp; Nvidia</span>
+                <span class="kpi-val">$144,70 / $134,85</span>
+                <span class="kpi-sub">303 mio. ANT-aktier fri 5. jan.</span>
             </div>
         </section>
 
-        <!-- NY SEKTION: PROGNOSELOG & SCENARIEVÆGTNING ("SIDEN SIDST") -->
+        <!-- NYT SELVSTÆNDIGT AFSNIT: FREMSKRIVNING FOR DE NÆSTE 3-4 UGER (JANUAR 2027) -->
+        <section id="fremskrivning" class="quant-card accent-red">
+            <div class="section-head">
+                <h2>Fremskrivning (Januar 2027): Hvad Sker Der Snart – Og Hvad Knækker Først?</h2>
+                <span class="section-badge">NÆSTE 3–4 UGER &bull; HANDLINGSPLAN</span>
+            </div>
+            <p class="quant-sub">
+                2027 åbner mandag med <strong>US 10Y i 5,21&nbsp;%</strong>, <strong>ACM Term Premium i 0,71&nbsp;%</strong>, <strong>USD/JPY i 162,94</strong> og <strong>15&nbsp;% kobbertold</strong> i kraft. Her er vores analyse af, om det første brud starter som en AI-likviditetsudløser, et obligations-/carry trade-chok – eller samtidigt.
+            </p>
+
+            <div class="forecast-grid">
+                <div class="forecast-week critical">
+                    <span class="forecast-date">Uge 1 &bull; 5.–10. januar 2027</span>
+                    <h3>AI-Udbudschok, Jobtal &amp; Kina-Modtræk</h3>
+                    <ul>
+                        <li><strong>5. jan. (Anthropic lock-up):</strong> Op til 303 mio. aktier frigives efter Sift-datalækagen og +79&nbsp;% i short interest. Risiko for akut smitte til hele AI-kæden (Nvidia, Oracle, hyperscalers).</li>
+                        <li><strong>8. jan. (Dec. NFP jobrapport):</strong> Stærke jobtal sender US 10Y over 2026-toppen (5,31&nbsp;%) og USD/JPY mod 165; svage tal rammer aktier uden at fjerne inflationen.</li>
+                        <li><strong>10. jan. (Kina sjældne jordarter):</strong> Suspenderet eksportkontrol udløber. Forvent kalibrerede kinesiske modtræk på råvarer eller landbrug efter S. 6088.</li>
+                    </ul>
+                </div>
+
+                <div class="forecast-week">
+                    <span class="forecast-date">Uge 2 &bull; 13.–19. januar 2027</span>
+                    <h3>Inflationsprøven &amp; Lock-Up Bølge 2</h3>
+                    <ul>
+                        <li><strong>13. jan. (US CPI for dec.):</strong> Markedet tester, hvor hurtigt $90-olie og 15&nbsp;% kobbertold løfter inflationsforventningerne.</li>
+                        <li><strong>19. jan. (Anthropic lock-up #2):</strong> Yderligere 353 mio. aktier frigives (samlet ~1,01 mia. aktier inden 2. februar – svarende til ~$146 mia.).</li>
+                        <li><strong>Tokyo-testen:</strong> Hvis USD/JPY krydser 165 efter CPI, stiger sandsynligheden for ny valutaintervention fra Finansministeriet (efter 27,13 bio. yen i 2026).</li>
+                    </ul>
+                </div>
+
+                <div class="forecast-week">
+                    <span class="forecast-date">Uge 3–4 &bull; 26.–28. januar 2027</span>
+                    <h3>FOMC-Mødet &amp; Q4-Regnskabsdom</h3>
+                    <ul>
+                        <li><strong>26.–27. jan. (FOMC-møde):</strong> 85–87&nbsp;% indpriset sandsynlighed for +25 bp til 4,25–4,50&nbsp;%. Det afgørende er, om Fed bekræfter 2–3 yderligere hop i 2027.</li>
+                        <li><strong>28. jan. (Dec. PCE &amp; Q4 BNP):</strong> Viser om den amerikanske realøkonomi begynder at bremse op under 7,25&nbsp;% boligrenter.</li>
+                        <li><strong>Q1-udbudsmur:</strong> US Treasury skal låne $800 mia. netto i Q1 frem mod finanslovs- og gældsloftsfristen den 19. marts.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="trigger-verdict">
+                <strong>Vurdering – AI-gnist eller obligationsbrud først? Det sker i to overlappende slag:</strong><br>
+                Den <strong>tekniske AI-likviditetsudløser (Anthropic 5. jan. / Nvidia-kæden)</strong> har den højeste sandsynlighed for at tænde den første synlige gnist i aktiemarkedet, fordi lock-up-datoen er mekanisk og rammer et indeks, hvor ~65&nbsp;% af S&amp;P 500 ifølge Steve Eisman er AI-eksponeret. Men <strong>obligations- og yen-chokket (US 10Y mod 5,31&nbsp;% og USD/JPY mod 165)</strong> rammer ind i præcis de samme uger (8.–13. jan.). Fordi gearede hedgefonde og ETF'er finansierer tech-positioner via kort dollar- og yen-likviditet, vil en AI-nedtur og et renteudbrud over 5,31&nbsp;% forstærke hinanden <em>samtidigt</em> – præcis som beskrevet i vores <a href="#teori" class="inline-link">teoretiske rammeværk (Abreu–Brunnermeier &amp; Sargent–Wallace)</a>.
+            </div>
+
+            <div class="checklist-box">
+                <h4>Sådan er du klædt på i januar: 4 konkrete alarmgrænser på skærmen</h4>
+                <div class="checklist-grid">
+                    <div>&bull; <strong>US 10Y &gt; 5,31&nbsp;%:</strong> Bryder 2026-toppen (5. okt.) og fjerner endegyldigt statsobligationers rolle som aktie-støddæmper.</div>
+                    <div>&bull; <strong>USD/JPY &gt; 165,00:</strong> Udløser akut risiko for japansk valutaintervention og tvungen afvikling af yen-carry trades.</div>
+                    <div>&bull; <strong>Anthropic &lt; $130 &amp; Oracle &lt; $105:</strong> Bekræfter, at udbudsoverhænget på 1,01 mia. aktier bryder tilliden til hele AI-infrastrukturkæden.</div>
+                    <div>&bull; <strong>VIX &gt; 25–30 kombineret med stigende 10Y:</strong> Signal om synkron <em>de-grossing</em>, hvor kontant likviditet og lavt gearet europæisk value giver bedst værn.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- UGE 53 STATUS & STEVE EISMAN -->
+        <section id="uge53" class="quant-card accent-amber">
+            <div class="section-head">
+                <h2>Uge 53 Status (1. jan. 2027): Nytårschok i Obligationer, Eismans AI-Advarsel &amp; Geopolitik</h2>
+                <span class="section-badge">ÅRSAFSLUTNING 2026</span>
+            </div>
+            <p class="quant-sub">
+                2026 lukkede med historisk divergens: Europa og Danmark slog USA stort, mens amerikanske statsobligationer fik deres værste nytårsaften siden 1962. Læs også den fulde gennemgang i <a href="arkiv.html" class="inline-link">Økonomisk Blog (Uge 53)</a>.
+            </p>
+
+            <div class="live-log-grid">
+                <div class="log-box">
+                    <h3>A. Obligationschok, Kobbertold &amp; Europa foran USA</h3>
+                    <p>
+                        <strong>US 10Y i 5,21&nbsp;% (+15 bp 31. dec.):</strong> Det høgeagtige FOMC-referat (hvor næsten alle ser flere rentehop i 2027, og datacenter-efterspørgsel nævnes direkte som prisdriver) sendte US 10Y op i højeste årsluk siden 2001. NY Feds <strong>ACM Term Premium</strong> steg til <strong>0,71&nbsp;%</strong> (+17 bp på to uger), <strong>10Y TIPS</strong> ramte 2,90–2,99&nbsp;%, og US 30Y boligrenter steg til <strong>7,25&nbsp;%</strong>.
+                    </p>
+                    <p>
+                        <strong>Europa slog Wall Street:</strong> OMX C25 lukkede i <strong>2.027,07 (+11,10&nbsp;% i 2026)</strong> og STOXX 600 i <strong>662,73 (+11,9&nbsp;%)</strong> mod S&amp;P 500 på <strong>7.265,61 (+6,14&nbsp;%)</strong> efter fire tabsmåneder i træk. Samtidig sprang USD/DKK til <strong>7,0896 kr.</strong> (EUR/USD 1,0545), så Brent ($90,33 efter Cuba-angreb og Iran/Hormuz-eskalation) steg +65&nbsp;% i euro i 2026. I Danmark trådte nye realkreditrenter i kraft i dag (F1/F3 3,44&nbsp;%, F5 3,53&nbsp;% hos Nykredit/Totalkredit).
+                    </p>
+                </div>
+
+                <div class="log-box">
+                    <h3>B. Steve Eisman om AI-Boblen – og Hans To Blinde Vinkler</h3>
+                    <p>
+                        I sit nye interview (29. dec.) peger Steve Eisman (<em>The Big Short</em>) på dotcom-boblen i 2000 frem for 2008: AI-omsætningen blev pustet op af "token maxing", som bremsede i sommer efter budgetchok, og kædekoncentrationen er ekstrem. Nvidia henter 70&nbsp;% af omsætningen fra 5 kunder, hyperscalerne henter 70&nbsp;% af AI-omsætningen fra OpenAI og Anthropic, Oracle har ~50&nbsp;% af sin ordrebog bundet på OpenAI, og <strong>~65&nbsp;% af S&amp;P 500</strong> er reelt AI-eksponeret.
+                    </p>
+                    <p>
+                        <strong>Vores stresstest af Eisman:</strong> Eisman undervurderer to systemiske risici i 2027: (1) At bankerne stadig rammes indirekte gennem <em>private credit</em>, off-balance-sheet datacenterleasing, Nvidias $118 mia. i partnergarantier og yen-carry trades. (2) At et AI-stop i dag møder et amerikansk budgetunderskud over $2.100 mia. og 5,21&nbsp;% lange renter – ikke år 2000's budgetoverskud.
+                    </p>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Parameter (1. jan. 2027)</th>
+                            <th>Status ved Årsskiftet (30.–31. dec.)</th>
+                            <th>Ændring (Uge 53 / 2026)</th>
+                            <th>Næste Katalysator</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Fed &amp; FOMC-referat</strong></td>
+                            <td class="txt-red">4,00–4,25&nbsp;% • 85–87&nbsp;% odds for jan.-hop</td>
+                            <td>Høgeagtigt referat; flere åbne for 50 bp</td>
+                            <td>8. jan. NFP • 13. jan. CPI • 26.–27. jan. FOMC</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Term Premium (Permanent)</strong></td>
+                            <td class="txt-red">ACM 0,71&nbsp;% • THREEFYTP10 0,90&nbsp;% • Comp. 1,00&nbsp;%</td>
+                            <td>ACM +5 bp/uge (+17 bp på 2 uger); TIPS 2,90–2,99&nbsp;%</td>
+                            <td>Q1 US-lånebehov: $800 mia. • 19. marts finanslov</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Lange Renter &amp; Spænd</strong></td>
+                            <td class="txt-red">US 10Y 5,21&nbsp;% (30Y 5,59&nbsp;%) • DK 3,08&nbsp;% • DE 3,29&nbsp;%</td>
+                            <td>US 10Y +103 bp i 2026; US–DK spænd ~213 bp; FR 4,73&nbsp;%</td>
+                            <td>Fransk valg april 2027 (OAT–Bund ~144 bp)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Japan (JGB &amp; Yen)</strong></td>
+                            <td class="txt-red">BoJ 1,50&nbsp;% • JGB 10Y 2,79&nbsp;% • USD/JPY 162,94</td>
+                            <td>FY27 renteforudsætning hævet 3,0&nbsp;% &rarr; 3,9&nbsp;%</td>
+                            <td>165-interventionslinjen (27,13 bio. ¥ brugt i 2026)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Handelskrig &amp; AI-Kredit</strong></td>
+                            <td>15&nbsp;% kobbertold &amp; S. 6088 i kraft i dag</td>
+                            <td>Kobber +15–19&nbsp;% natligt; ANT $144,70 (&minus;6&nbsp;%)</td>
+                            <td>5. jan. ANT lock-up • 10. jan. Kina sjældne jordarter</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Valuta, Olie, Guld &amp; BTC</strong></td>
+                            <td>USD/DKK 7,09 • Brent $90,33 • Guld $3.586 • BTC $49,2k</td>
+                            <td>Brent +48&nbsp;% USD / +65&nbsp;% EUR; Guld &minus;18&nbsp;%; BTC &minus;43&nbsp;%</td>
+                            <td>Iran-beredthed, Cuba-opfølgning &amp; Hormuz-trafik</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="source-footer">
+                <strong>Kilder (Uge 53):</strong> 
+                <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener noreferrer">Federal Reserve FOMC Minutes (30. dec.)</a> &bull; 
+                <a href="https://fred.stlouisfed.org/series/THREEFYTP10" target="_blank" rel="noopener noreferrer">FRED THREEFYTP10 / ACM Term Premium</a> &bull; 
+                <a href="https://www.youtube.com/watch?v=9xJ1yQ" target="_blank" rel="noopener noreferrer">Steve Eisman / Diary Of A CEO (29. dec.)</a> &bull; 
+                <a href="https://www.euroinvestor.dk/markeder/indeks/omx-c25/64283" target="_blank" rel="noopener noreferrer">OMX C25</a> &bull; 
+                Freddie Mac PMMS &bull; White House Fact Sheet (15 % kobbertold) &bull; CBS News (S. 6088).
+            </div>
+        </section>
+
+        <!-- PROGNOSELOG & SCENARIEVÆGTNING (UGE 52 -> UGE 53) -->
         <section id="prognoselog" class="quant-card accent-blue">
             <div class="section-head">
-                <h2>Prognoselog &amp; Scenarievægtning (Uge 51 &rarr; Uge 52)</h2>
+                <h2>Prognoselog &amp; Scenarievægtning (Uge 52 &rarr; Uge 53)</h2>
                 <span class="section-badge blue">FALSIFICERBAR LOG</span>
             </div>
-            <p class="quant-sub">Løbende sporing af vores hovedteser mod virkeligheden samt fordeling af 100&nbsp;% vægt på tre mulige forløb for 1. halvår 2027.</p>
+            <p class="quant-sub">Løbende sporing af vores nøgleparametre fra uge til uge samt opdateret vægtning for 1. halvår 2027.</p>
 
             <div class="table-wrap">
                 <table class="data-table">
                     <thead>
                         <tr>
                             <th>Tese / Nøgletal</th>
-                            <th>Uge 51 (18. dec.)</th>
                             <th>Uge 52 (25. dec.)</th>
-                            <th>Status / Ændring siden sidst</th>
+                            <th>Uge 53 (1. jan.)</th>
+                            <th>Ændring siden sidst</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td><strong>US 10Y Statsrente</strong></td>
-                            <td class="num">4,99&nbsp;%</td>
-                            <td class="num txt-red">5,03&nbsp;%</td>
-                            <td class="txt-red"><strong>+4 bp (Brudt over 5&nbsp;%-muren)</strong></td>
+                            <td class="num">5,03&nbsp;%</td>
+                            <td class="num txt-red">5,21&nbsp;%</td>
+                            <td class="txt-red"><strong>+18 bp</strong> (Nærmer sig 2026-toppen på 5,31&nbsp;%)</td>
                         </tr>
                         <tr>
                             <td><strong>ACM 10Y Term Premium</strong></td>
-                            <td class="num">0,54&nbsp;%</td>
-                            <td class="num txt-red">0,66&nbsp;%</td>
-                            <td class="txt-red"><strong>+12 bp</strong> (Bekræfter gældspres)</td>
+                            <td class="num">0,66&nbsp;%</td>
+                            <td class="num txt-red">0,71&nbsp;%</td>
+                            <td class="txt-red"><strong>+5 bp</strong> (+17 bp på godt to uger)</td>
                         </tr>
                         <tr>
                             <td><strong>Japan USD/JPY &amp; JGB 10Y</strong></td>
-                            <td class="num">161,6 / 2,65&nbsp;%</td>
-                            <td class="num txt-red">161,86 / 2,73&nbsp;%</td>
-                            <td class="txt-red"><strong>Knækpunkt 162</strong> trues efter rekordbudget</td>
+                            <td class="num">161,86 / 2,73&nbsp;%</td>
+                            <td class="num txt-red">162,94 / 2,79&nbsp;%</td>
+                            <td class="txt-red"><strong>Brudt over 162</strong> – bevæger sig mod 165</td>
                         </tr>
                         <tr>
                             <td><strong>Januar Fed-hop (CME)</strong></td>
-                            <td class="num">80,4&nbsp;%</td>
-                            <td class="num txt-red">85,0&nbsp;%</td>
-                            <td class="txt-red"><strong>+4,6 %-pt.</strong> efter Kerne-PCE på 3,4&nbsp;%</td>
+                            <td class="num">85,0&nbsp;%</td>
+                            <td class="num txt-red">87,0&nbsp;%</td>
+                            <td class="txt-red"><strong>+2,0 %-pt.</strong> efter høgeagtigt FOMC-referat</td>
                         </tr>
                         <tr>
                             <td><strong>S&amp;P 500 (Luk)</strong></td>
-                            <td class="num">7.301</td>
-                            <td class="num txt-green">7.430,93</td>
-                            <td><strong>+1,78&nbsp;%</strong> i tynd julehandel (VIX 14,82)</td>
+                            <td class="num">7.430,93</td>
+                            <td class="num txt-red">7.265,61</td>
+                            <td class="txt-red"><strong>&minus;2,22&nbsp;%</strong> (Dødskryds &amp; 4 røde dage)</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
 
-            <h3 style="font-size: 0.94rem; color: var(--dark); margin: 18px 0 4px 0;">Vægtning af 3 Scenarier for 1. Halvår 2027 (Siden sidst: Risiko for Kreditbrud +5 %-pt.)</h3>
+            <h3 style="font-size: 0.94rem; color: var(--dark); margin: 18px 0 4px 0;">Vægtning af 3 Scenarier for 1. Halvår 2027 (Siden sidst: Kredit- &amp; Renteklemme +5 %-pt. til 60&nbsp;%)</h3>
             <div class="scenario-bar">
-                <div class="scen-seg" style="width: 55%; background: #b91c1c;">55 % Kredit- &amp; Renteklemme</div>
-                <div class="scen-seg" style="width: 30%; background: #64829c;">30 % Stagflationær Sideværts</div>
-                <div class="scen-seg" style="width: 15%; background: #059669;">15 % Blød Landing</div>
+                <div class="scen-seg" style="width: 60%; background: #b91c1c;">60 % Kredit- &amp; Renteklemme</div>
+                <div class="scen-seg" style="width: 28%; background: #64829c;">28 % Stagflationær Sideværts</div>
+                <div class="scen-seg" style="width: 12%; background: #059669;">12 % Blød Landing</div>
             </div>
 
             <div class="scen-grid">
                 <div class="scen-card" style="border-top: 3px solid var(--danger);">
-                    <h4>Hovedscenarie (55&nbsp;%)</h4>
-                    <p>US 10Y bider sig fast over 5&nbsp;%, Japan tvinges til salg af US Treasuries, og AI-/erhvervskredit møder lukkede døre i Q1 2027.</p>
+                    <h4>Hovedscenarie (60&nbsp;%)</h4>
+                    <p>US 10Y bryder 5,31&nbsp;%, Japan intervenerer nær 165, og Anthropic/AI-udbudschokket udløser bredere kreditstramning i Q1.</p>
                 </div>
                 <div class="scen-card" style="border-top: 3px solid var(--steel);">
-                    <h4>Mellemscenarie (30&nbsp;%)</h4>
-                    <p>Høje renter og 90 $-olie fastholder flade aktieindeks med voldelige sektorrotationer ud af US tech over i energi og value.</p>
+                    <h4>Mellemscenarie (28&nbsp;%)</h4>
+                    <p>Høje renter og kobber-/olieinflation fastholder flade indeks med fortsat rotation fra US tech til europæisk og dansk value.</p>
                 </div>
                 <div class="scen-card" style="border-top: 3px solid var(--safe);">
-                    <h4>Modscenarie (15&nbsp;%)</h4>
-                    <p>Hurtigt fald i olie- og serviceinflation giver Fed og ECB plads til at pause før kreditmarkedet knækker.</p>
+                    <h4>Modscenarie (12&nbsp;%)</h4>
+                    <p>Geopolitisk afspænding og faldende oliepriser giver Fed plads til at bremse rentehoppene før realøkonomien knækker.</p>
                 </div>
             </div>
         </section>
 
-        <!-- NY SEKTION: INTERAKTIV S&P 500 NORMALISERINGSSKYDER -->
+        <!-- INTERAKTIV S&P 500 NORMALISERINGSSKYDER -->
         <section id="skyder" class="quant-card accent-red">
             <div class="section-head">
                 <h2>Beregn Selv: Interaktiv S&amp;P 500 Normaliseringsskyder</h2>
                 <span class="section-badge">REN MATEMATIK (SHILLER / NGDP)</span>
             </div>
             <p class="quant-sub">
-                Flyt skyderne for at se, hvor S&amp;P 500 (luk 24. dec.: <strong>7.430,93</strong>) lander matematisk, hvis P/E og virksomhedernes indtjeningsandel af nominelt BNP normaliseres mod gennemsnittet for 1947–2026.
+                Flyt skyderne for at se, hvor S&amp;P 500 (årsluk 31. dec. 2026: <strong>7.265,61</strong>) lander matematisk, hvis P/E og indtjeningsandelen af nominelt BNP normaliseres mod gennemsnittet for 1947–2026.
             </p>
 
             <div class="slider-panel">
@@ -526,7 +722,7 @@
                         <div class="slider-hints">
                             <span>12,0x (Krise)</span>
                             <span>18,4x (Gns. 1947–26)</span>
-                            <span>25,2x (Aktuel)</span>
+                            <span>24,6x (Aktuel)</span>
                         </div>
                     </div>
 
@@ -547,11 +743,11 @@
                 <div class="slider-output-grid">
                     <div>
                         <span class="out-lbl">Implicit S&amp;P 500 Niveau</span>
-                        <span id="spOutput" class="out-val">3.192</span>
+                        <span id="spOutput" class="out-val">3.197</span>
                     </div>
                     <div>
-                        <span class="out-lbl">Ændring fra 7.430,93</span>
-                        <span id="spChange" class="out-val txt-red">&minus;57,0&nbsp;%</span>
+                        <span class="out-lbl">Ændring fra 7.265,61</span>
+                        <span id="spChange" class="out-val txt-red">&minus;56,0&nbsp;%</span>
                     </div>
                     <div>
                         <span class="out-lbl">Implicit Earnings Yield (E/P)</span>
@@ -560,90 +756,11 @@
                 </div>
 
                 <div class="preset-row">
-                    <button class="preset-btn" onclick="setScenario(25.2, 170)">Aktuelt niveau (7.431)</button>
+                    <button class="preset-btn" onclick="setScenario(24.6, 170)">Årsluk 2026 (7.266)</button>
                     <button class="preset-btn" onclick="setScenario(18.4, 170)">Kun P/E normal (18,4x)</button>
-                    <button class="preset-btn" onclick="setScenario(25.2, 100)">Kun Indtjening/NGDP normal (100)</button>
+                    <button class="preset-btn" onclick="setScenario(24.6, 100)">Kun Indtjening/NGDP normal (100)</button>
                     <button class="preset-btn" onclick="setScenario(18.4, 100)" style="border-color:var(--danger); color:var(--danger);">Begge dele normaliseret</button>
                 </div>
-            </div>
-        </section>
-
-        <!-- SEKTION: JAPAN FÅR LÆSSET TIL AT VÆLTE + UGE 52 STATUS -->
-        <section id="japan" class="quant-card accent-amber">
-            <div class="section-head">
-                <h2>Uge 52 Fokus (25. dec.): Hvorfor Japans Rekordbudget Får Læsset til at Vælte</h2>
-                <span class="section-badge">SARGENT–WALLACE I REALTID</span>
-            </div>
-            <p class="quant-sub">Mens aktierne steg i tynd julehandel, afslørede finansieringstallene bag premierminister Sanae Takaichis FY2027-budget den mest akutte suveræne gældsklemme i den udviklede verden.</p>
-
-            <div class="live-log-grid">
-                <div class="log-box">
-                    <h3>A. Japan: 34,7 Bio. Yen i Gældsbetjening</h3>
-                    <p>
-                        Japans FY2027-budget på <strong>151,7 bio. yen (~937 mia. dollar)</strong> løfter loftet for nye statsobligationer med 10 bio. yen til <strong>~40 bio. yen</strong>. Samtidig sætter udgifterne til at servicere statsgælden rekord på <strong>34,7 bio. yen</strong> — næsten ni tiendedele af hele den nye gældsoptagelse.
-                    </p>
-                    <p>
-                        Med BoJ-styringsrenten i 1,50&nbsp;% (højeste i 31 år) og 10-årige JGB-renter i <strong>2,72–2,73&nbsp;%</strong> har yenen alligevel svækket sig til <strong>161,86/USD</strong>. Når Tokyo tvinges til at forsvare valutaen og finansiere eget underskud, drænes det globale marked for japansk kapital (salg af US Treasuries).
-                    </p>
-                </div>
-
-                <div class="log-box">
-                    <h3>B. USA-Makro, Chipkrig (S. 6088) &amp; Hormuz</h3>
-                    <p>
-                        <strong>US 10Y over 5&nbsp;%:</strong> Kerne-PCE i 3-års top (3,4&nbsp;%), BNP +4,3&nbsp;% og ACM Term Premium op +12 bp til 0,66&nbsp;% har sendt US 10Y til <strong>5,03&nbsp;%</strong> og 30-årige boligrenter til <strong>7,21&nbsp;%</strong>.
-                    </p>
-                    <p>
-                        <strong>Chipkrig &amp; Energi:</strong> Trump underskriver <em>Export Controls Modernization Act</em> (331–0 i Huset), hvis MATCH Act giver EU/ASML 150 dage til at stramme Kina-kontrollen. Samtidig fastholder tre tankskibsangreb ved Hormuzstrædet Brent i <strong>$90,80 (+50,7&nbsp;% YoY)</strong>.
-                    </p>
-                </div>
-            </div>
-
-            <div class="table-wrap">
-                <table class="data-table">
-                    <thead>
-                        <tr>
-                            <th>Parameter (Uge 52 — 25. dec. 2026)</th>
-                            <th>Aktuel Status</th>
-                            <th>Næste Katalysator</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Japan (Budget &amp; Valuta)</strong></td>
-                            <td class="txt-red">Budget 151,7 bio. ¥ • Gældsbetjening 34,7 bio. ¥ • USD/JPY 161,86</td>
-                            <td>JGB-reaktion ved genåbning efter jul; valutaintervention ved &gt;162</td>
-                        </tr>
-                        <tr>
-                            <td><strong>US Inflation &amp; Vækst</strong></td>
-                            <td class="txt-red">PCE 3,8&nbsp;% • Kerne-PCE 3,4&nbsp;% (3-års top) • BNP Q3 +4,3&nbsp;%</td>
-                            <td><strong>8. jan. 2027:</strong> Dec. jobrapport (NFP); 85&nbsp;% odds for jan.-Fed-hop</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Lange Renter &amp; Term Premium</strong></td>
-                            <td class="txt-red">US 10Y 5,03&nbsp;% • ACM TP 0,66&nbsp;% • 10Y TIPS 2,86&nbsp;%</td>
-                            <td>DE 10Y 3,26&nbsp;% • DK 10Y 3,05&nbsp;% • FR 10Y 4,70&nbsp;% (OAT-Bund 1,44 pp)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>AI-Kredit &amp; Chip-lov</strong></td>
-                            <td>S. 6088 vedtaget (331–0) • SpaceX/Apollo lease $51,3B @ 8,28&nbsp;%</td>
-                            <td><strong>5. jan. 2027:</strong> Næste Anthropic lock-up (303 mio. aktier)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Energi, Guld &amp; Krypto</strong></td>
-                            <td>Brent $90,80 • Guld $3.636 (&minus;18,8&nbsp;% YoY) • BTC $49.363</td>
-                            <td>Hormuz-trafik nede på ~11&nbsp;% efter 3 angreb 24. dec.</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <div class="source-footer">
-                <strong>Kilder (Uge 52):</strong> 
-                <a href="https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026" target="_blank" rel="noopener noreferrer">BEA PCE &amp; Q3 GDP</a> &bull; 
-                <a href="https://fred.stlouisfed.org/series/THREEFYTP10" target="_blank" rel="noopener noreferrer">FRED THREEFYTP10 / ACM Term Premium</a> &bull; 
-                <a href="https://world.storm.mg/articles/1194416" target="_blank" rel="noopener noreferrer">Japan FY2027 Budget</a> &bull; 
-                <a href="https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act" target="_blank" rel="noopener noreferrer">ASML / MATCH Act</a> &bull; 
-                Freddie Mac &bull; Trading Economics.
             </div>
         </section>
 
@@ -651,18 +768,18 @@
         <section id="rentegraf" class="quant-card accent-blue">
             <div class="section-head">
                 <h2>Udvikling i den Nominelle Rente over de Sidste 5 År (2021–2026)</h2>
-                <span class="section-badge blue">FRA NULRENTE TIL 5,03&nbsp;%</span>
+                <span class="section-badge blue">FRA NULRENTE TIL 5,21&nbsp;%</span>
             </div>
-            <p class="quant-sub">Renteskiftet fra 2021 til december 2026 (US 10Y +3,53 %-pt.) forklarer, hvorfor 5-års refinansieringsmuren rammer netop nu.</p>
+            <p class="quant-sub">Renteskiftet fra 2021 til årsluk 2026 (US 10Y +3,71 %-pt.) forklarer, hvorfor 5-års refinansieringsmuren rammer netop nu ved indgangen til 2027.</p>
 
             <div class="svg-chart-wrap">
                 <div class="chart-legend">
-                    <span class="legend-item"><span class="legend-swatch" style="background:#b91c1c;"></span>US 10Y Statsrente (5,03 %)</span>
+                    <span class="legend-item"><span class="legend-swatch" style="background:#b91c1c;"></span>US 10Y Statsrente (5,21 %)</span>
                     <span class="legend-item"><span class="legend-swatch" style="background:#d97706;"></span>Fed Funds (4,25 %)</span>
-                    <span class="legend-item"><span class="legend-swatch" style="background:#1e3a8a;"></span>DK 10Y Statsrente (3,05 %)</span>
+                    <span class="legend-item"><span class="legend-swatch" style="background:#1e3a8a;"></span>DK 10Y Statsrente (3,08 %)</span>
                     <span class="legend-item"><span class="legend-swatch" style="background:#059669;"></span>ECB Indlånsrente (2,75 %)</span>
                 </div>
-                <svg viewBox="0 0 820 320" style="width:100%; height:auto; display:block; font-family: monospace;" role="img" aria-label="Udvikling i nominelle renter 2021 til 2026">
+                <svg viewBox="0 0 820 320" style="width:100%; height:auto; display:block; font-family: monospace;" role="img" aria-label="Udvikling i nominelle renter 2021 til årsluk 2026">
                     <g stroke="#e2e8f0" stroke-width="1">
                         <line x1="55" y1="30" x2="760" y2="30" />
                         <line x1="55" y1="68" x2="760" y2="68" stroke="#fecaca" stroke-dasharray="4,4" />
@@ -680,14 +797,14 @@
                     </g>
                     <g fill="#475569" font-size="11" font-weight="bold" text-anchor="middle">
                         <text x="70" y="314">2021</text><text x="205" y="314">2022</text><text x="340" y="314">2023</text>
-                        <text x="475" y="314">2024</text><text x="610" y="314">2025</text><text x="745" y="314">Dec 26</text>
+                        <text x="475" y="314">2024</text><text x="610" y="314">2025</text><text x="745" y="314">Ult. 26</text>
                     </g>
-                    <polyline fill="none" stroke="#b91c1c" stroke-width="3" points="70,201 205,114 340,106 475,91 610,95 745,67" />
-                    <g fill="#b91c1c"><circle cx="745" cy="67" r="5" /><text x="754" y="71" font-size="11" font-weight="bold">5,03%</text></g>
+                    <polyline fill="none" stroke="#b91c1c" stroke-width="3" points="70,201 205,114 340,106 475,91 610,95 745,60" />
+                    <g fill="#b91c1c"><circle cx="745" cy="60" r="5" /><text x="754" y="64" font-size="11" font-weight="bold">5,21%</text></g>
                     <polyline fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6,3" points="70,248 205,87 340,49 475,87 610,115 745,96" />
                     <g fill="#d97706"><circle cx="745" cy="96" r="4.5" /><text x="754" y="100" font-size="11" font-weight="bold">4,25%</text></g>
-                    <polyline fill="none" stroke="#1e3a8a" stroke-width="3" points="70,254 205,159 340,171 475,174 610,163 745,142" />
-                    <g fill="#1e3a8a"><circle cx="745" cy="142" r="5" /><text x="754" y="142" font-size="11" font-weight="bold">3,05%</text></g>
+                    <polyline fill="none" stroke="#1e3a8a" stroke-width="3" points="70,254 205,159 340,171 475,174 610,163 745,141" />
+                    <g fill="#1e3a8a"><circle cx="745" cy="141" r="5" /><text x="754" y="141" font-size="11" font-weight="bold">3,08%</text></g>
                     <polyline fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="6,3" points="70,277 205,182 340,106 475,144 610,172 745,154" />
                     <g fill="#059669"><circle cx="745" cy="154" r="4.5" /><text x="754" y="160" font-size="11" font-weight="bold">2,75%</text></g>
                 </svg>
@@ -703,27 +820,24 @@
             <div class="theory-prose-block">
                 <span class="theory-tag">1. Abreu &amp; Brunnermeier + Milton Friedman</span>
                 <h3>Forsinkelseseffekten som den blinde vinkel</h3>
-                <p>Rationelle investorer forveksler pengepolitikkens lange og variable forsinkelse (12–18 mdr. i realøkonomien; 5–6 år via WAM på gældssiden) med fundamental modstandskraft. Når de reale skadevirkninger slår igennem, findes der intet ordnet exitvindue.</p>
+                <p>Rationelle investorer forveksler pengepolitikkens lange og variable forsinkelse (12–18 mdr. i realøkonomien; 5–6 år via WAM på gældssiden) med fundamental modstandskraft. Se også hvordan disse incitaments- og spilteoretiske mekanismer kobles til kontrakt- og værdikædedesign under <a href="forskning.html" class="inline-link">Copenhagen Business School &amp; Bæredygtig Kapitalisme</a>.</p>
             </div>
             <div class="theory-prose-block">
                 <span class="theory-tag">2. Hayek + Solow + Minsky + Kalecki + Sargent–Wallace</span>
                 <h3>Kapitalcyklus, statsunderskud og den japanske ketsjereffekt</h3>
-                <p>AI-chips afskrives på ~3 år, mens produktiviteten tager et årti og leasingforpligtelser løber 5–10 år. Samtidig maskerer amerikanske og japanske statsunderskud væksten, indtil stigende realrenter (2,86&nbsp;%) og Term Premium (0,66&nbsp;%) fjerner statsobligationernes rolle som støddæmper.</p>
-            </div>
-            <div class="trigger-verdict">
-                <strong>Systemisk udløser:</strong> Kreditnedbruddet i private credit/datacentre er den synlige første udløser; tillidspresset i rulningen af USA's og Japans statsgæld (Term Premium &amp; USD/JPY) er den systemiske forstærker.
+                <p>AI-chips afskrives på ~3 år, mens produktiviteten tager et årti og infrastrukturforpligtelser løber 5–10 år. Samtidig maskerer amerikanske og japanske statsunderskud væksten, indtil stigende realrenter (2,90–2,99&nbsp;%) og Term Premium (0,71&nbsp;%) fjerner statsobligationers rolle som støddæmper.</p>
             </div>
         </section>
     </main>
 
     <footer>
-        &copy; 2026 Lasse Holt. Kvantitativ Makroøkonomisk Radar &amp; Prognoselog.
+        &copy; 2027 Lasse Holt. Kvantitativ Makroøkonomisk Radar &amp; Prognoselog.
     </footer>
 
     <!-- JAVASCRIPT TIL INTERAKTIV S&P 500 NORMALISERINGSSKYDER -->
     <script>
-        const baseSP = 7430.93;
-        const basePE = 25.2;
+        const baseSP = 7265.61;
+        const basePE = 24.6;
         const baseNGDP = 170;
 
         const peSlider = document.getElementById('peSlider');
